@@ -1,0 +1,4200 @@
+[
+  {
+    "source_id": "1",
+    "name_reading": "すくなひこ",
+    "name_ja": "スクナヒコ",
+    "name_en": "SUKUNAHIKO",
+    "prefecture": null,
+    "source_prefecture_label": "特別キャラクター",
+    "illustrator": "ぽよよん(ハートマーク)ろっく",
+    "voice_actor": "水樹奈々",
+    "color_code": "#dddddd",
+    "school_year": "-",
+    "club": "－",
+    "source_birthday": "？？？",
+    "birthday_month": null,
+    "birthday_day": null,
+    "constellation": "不明",
+    "blood_type": "不明",
+    "height_cm": 137,
+    "hobby": "イタズラ・無茶ぶり",
+    "special_skill": "八百万の知識",
+    "likes": "全国各地の温泉饅頭とお酒",
+    "dislikes": "神としての細かい雑務",
+    "unit_lore": "特別キャラクター",
+    "unit_names": [],
+    "onsen_names": [],
+    "coordinates": [],
+    "release_date": "2017-04-17",
+    "warnings": [
+      "特別キャラクター is a source category, not a prefecture or unit.",
+      "Birthday unknown; normalized month and day are null."
+    ]
+  },
+  {
+    "source_id": "2",
+    "name_reading": "うるめ ありあ",
+    "name_ja": "潤目アリア",
+    "name_en": "ARIA URUME",
+    "prefecture": null,
+    "source_prefecture_label": "特別キャラクター",
+    "illustrator": "荻pote",
+    "voice_actor": "井上喜久子",
+    "color_code": "#00bfff",
+    "school_year": "-",
+    "club": "－",
+    "source_birthday": "7月7日（17歳）",
+    "birthday_month": 7,
+    "birthday_day": 7,
+    "constellation": "蟹座",
+    "blood_type": "O型",
+    "height_cm": 163,
+    "hobby": "水族館めぐり、噴水鑑賞",
+    "special_skill": "小舟での川下り",
+    "likes": "ブルーハワイ味のかき氷",
+    "dislikes": "魚料理",
+    "unit_lore": "特別キャラクター",
+    "unit_names": [
+      "ラクア"
+    ],
+    "onsen_names": [],
+    "coordinates": [],
+    "release_date": "2017-04-17",
+    "warnings": [
+      "特別キャラクター is a source category, not a prefecture or unit."
+    ]
+  },
+  {
+    "source_id": "8",
+    "name_reading": "のぼりべつ あやせ",
+    "name_ja": "登別綾瀬",
+    "name_en": "AYASE NOBORIBETSU",
+    "prefecture": "北海道",
+    "illustrator": "アマガイタロー",
+    "voice_actor": "日岡なつみ",
+    "color_code": "#68d2f8",
+    "school_year": "高等部三年",
+    "club": "？？？",
+    "birthday_month": 7,
+    "birthday_day": 24,
+    "constellation": "獅子座",
+    "blood_type": "O型",
+    "height_cm": 165,
+    "hobby": "ボディケア、可愛いむすめをハグすること",
+    "special_skill": "ポージング（何をしてもサマになる）",
+    "likes": "タコ燻、ホタテ燻",
+    "dislikes": "異性からのアプローチ",
+    "unit_lore": "SPRiNGS",
+    "unit_names": [
+      "SPRiNGS"
+    ],
+    "onsen_names": [
+      "登別温泉"
+    ],
+    "coordinates": [
+      "42.4946, 141.1440"
+    ],
+    "release_date": "2016-12-28"
+  },
+  {
+    "source_id": "26",
+    "name_reading": "ゆのかわ せいら",
+    "name_ja": "湯の川聖羅",
+    "name_en": "SEIRA YUNOKAWA",
+    "prefecture": "北海道",
+    "illustrator": "こうましろ",
+    "voice_actor": "野口瑠璃子",
+    "color_code": "#40e0d0",
+    "school_year": "高等部三年",
+    "club": "帰宅部",
+    "birthday_month": 7,
+    "birthday_day": 27,
+    "constellation": "獅子座",
+    "blood_type": "O型",
+    "height_cm": 155,
+    "hobby": "夜景を見る、癒しグッズの収集",
+    "special_skill": "マッサージ、アロマオイルの調合",
+    "likes": "メンバーの笑顔、塩ラーメン、黒川姫楽",
+    "dislikes": "怪我をしそうな無茶な振る舞い",
+    "unit_lore": "Adhara",
+    "unit_names": [
+      "Adhara"
+    ],
+    "onsen_names": [
+      "湯の川温泉"
+    ],
+    "coordinates": [
+      "41.7790, 140.7858"
+    ],
+    "release_date": "2017-07-07"
+  },
+  {
+    "source_id": "60",
+    "name_reading": "じょうざんけい いずみ",
+    "name_ja": "定山渓泉美",
+    "name_en": "IZUMI JOZANKEI",
+    "prefecture": "北海道",
+    "illustrator": "凍咲しいな",
+    "voice_actor": "小野早稀",
+    "color_code": "#3cb371",
+    "school_year": "高等部三年",
+    "club": "チア部",
+    "birthday_month": 11,
+    "birthday_day": 4,
+    "constellation": "蠍座",
+    "blood_type": "AB型",
+    "height_cm": 149,
+    "hobby": "イタズラ",
+    "special_skill": "人を驚かせること",
+    "likes": "きゅうり、魚全般",
+    "dislikes": "褒められること",
+    "unit_lore": "OH YOU LADY?",
+    "unit_names": [
+      "OH YOU LADY?"
+    ],
+    "onsen_names": [
+      "定山渓温泉"
+    ],
+    "coordinates": [
+      "42.9663, 141.1672"
+    ],
+    "release_date": "2017-11-21"
+  },
+  {
+    "source_id": "84",
+    "name_reading": "あかんこ ぴりか",
+    "name_ja": "阿寒湖ぴりか",
+    "name_en": "PIRIKA AKANKO",
+    "prefecture": "北海道",
+    "illustrator": "plan",
+    "voice_actor": "上間江望",
+    "color_code": "#ff9182",
+    "school_year": "高等部二年",
+    "club": "スキー部",
+    "birthday_month": 2,
+    "birthday_day": 14,
+    "constellation": "水瓶座",
+    "blood_type": "O型",
+    "height_cm": 160,
+    "hobby": "ワカサギ釣り",
+    "special_skill": "ウィンタースポーツ全般",
+    "likes": "まりも",
+    "dislikes": "静かな場所",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "阿寒湖温泉"
+    ],
+    "coordinates": [
+      "43.4334, 144.0996"
+    ],
+    "release_date": "2018-02-13"
+  },
+  {
+    "source_id": "105",
+    "name_reading": "とうやこ のんの",
+    "name_ja": "洞爺湖のんの",
+    "name_en": "NONNO TOYAKO",
+    "prefecture": "北海道",
+    "illustrator": "サイトー",
+    "voice_actor": "五十嵐裕美",
+    "color_code": "#dcd0e6",
+    "school_year": "高等部二年",
+    "club": "釣り部",
+    "birthday_month": 3,
+    "birthday_day": 14,
+    "constellation": "魚座",
+    "blood_type": "AB型",
+    "height_cm": 170,
+    "hobby": "地質学の研究、散歩(美しい日本の歩きたくなるみち500選に選定されている)",
+    "special_skill": "エゾシカとの会話、釣り",
+    "likes": "セロリ、水中花火",
+    "dislikes": "面倒なことすべて",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "洞爺湖温泉"
+    ],
+    "coordinates": [
+      "42.5654, 140.8211"
+    ],
+    "release_date": "2018-06-22"
+  },
+  {
+    "source_id": "107",
+    "name_reading": "ゆき・きゃにおん・そううんきょう",
+    "name_ja": "雪・キャニオン・層雲峡",
+    "name_en": "SOUNKYO CANYON YUKI",
+    "prefecture": "北海道",
+    "illustrator": "sakiyamama",
+    "voice_actor": "東山奈央",
+    "color_code": "#bf793f",
+    "school_year": "高等部三年",
+    "club": "釣り部・スキー部",
+    "birthday_month": 9,
+    "birthday_day": 9,
+    "constellation": "乙女座",
+    "blood_type": "A型",
+    "height_cm": 165,
+    "hobby": "スキー、ニジマス釣り",
+    "special_skill": "氷瀑の彫刻、英語",
+    "likes": "大雪高原牛、渓谷味豚（みとん）",
+    "dislikes": "雪解けの春（冬が好き）",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "層雲峡温泉"
+    ],
+    "coordinates": [
+      "43.7270, 142.9468"
+    ],
+    "release_date": "2018-06-29"
+  },
+  {
+    "source_id": "125",
+    "name_reading": "とよとみ みゆ",
+    "name_ja": "豊富水由",
+    "name_en": "MIYU TOYOTOMI",
+    "prefecture": "北海道",
+    "illustrator": "千種みのり",
+    "voice_actor": "花井美春",
+    "color_code": "#ed9c27",
+    "school_year": "高等部二年",
+    "club": "陸上部",
+    "birthday_month": 5,
+    "birthday_day": 17,
+    "constellation": "牡牛座",
+    "blood_type": "B型",
+    "height_cm": 167,
+    "hobby": "ロードレース、フィールドワーク、農業の研究",
+    "special_skill": "病気に最適な民間療法を教えられる（特に皮膚病）",
+    "likes": "豊富牛乳、秋鮭、ホッキ貝",
+    "dislikes": "自然環境の悪化",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "豊富温泉"
+    ],
+    "coordinates": [
+      "45.0731, 141.8441"
+    ],
+    "release_date": "2022-09-26"
+  },
+  {
+    "source_id": "33",
+    "name_reading": "すかゆ さゆき",
+    "name_ja": "酸ヶ湯紗雪",
+    "name_en": "SAYUKI SUKAYU",
+    "prefecture": "青森県",
+    "illustrator": "やすも",
+    "voice_actor": "のぐちゆり",
+    "color_code": "#46be64",
+    "school_year": "中等部三年",
+    "club": "ワンダーフォーゲル部",
+    "birthday_month": 2,
+    "birthday_day": 7,
+    "constellation": "水瓶座",
+    "blood_type": "B型",
+    "height_cm": 159,
+    "hobby": "ミリタリーもの集め",
+    "special_skill": "サバイバルゲーム",
+    "likes": "じゃっぱ汁、ミリ飯",
+    "dislikes": "泡風呂、こんにゃく",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "酸ヶ湯温泉"
+    ],
+    "coordinates": [
+      "40.6503, 140.8507"
+    ],
+    "release_date": "2017-08-11"
+  },
+  {
+    "source_id": "50",
+    "name_reading": "あさむし ゆうな",
+    "name_ja": "浅虫夕凪",
+    "name_en": "YUUNA ASAMUSHI",
+    "prefecture": "青森県",
+    "illustrator": "しゅがお",
+    "voice_actor": "真野あゆみ",
+    "color_code": "#aacf53",
+    "school_year": "中等部一年",
+    "club": "手芸部",
+    "birthday_month": 11,
+    "birthday_day": 9,
+    "constellation": "蠍座",
+    "blood_type": "A型",
+    "height_cm": 158,
+    "hobby": "夜の巷を徘徊すること",
+    "special_skill": "津軽三味線、ねぶた祭のハネト（踊り子）",
+    "likes": "ホタテラーメン、久慈良餅、SL",
+    "dislikes": "標準語",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "浅虫温泉"
+    ],
+    "coordinates": [
+      "40.8894, 140.8618"
+    ],
+    "release_date": "2017-10-17"
+  },
+  {
+    "source_id": "21",
+    "name_reading": "はなまき すいか",
+    "name_ja": "花巻吹歌",
+    "name_en": "SUIKA HANAMAKI",
+    "prefecture": "岩手県",
+    "illustrator": "リン☆ユウ",
+    "voice_actor": "飯田里穂",
+    "color_code": "#c0eb75",
+    "school_year": "高等部一年",
+    "club": "合唱部（幽霊部員）",
+    "birthday_month": 3,
+    "birthday_day": 23,
+    "constellation": "牡羊座",
+    "blood_type": "AB型",
+    "height_cm": 160,
+    "hobby": "バラを鑑賞すること、音楽を聴くこと",
+    "special_skill": "美しい造形、美しい旋律、美しい言葉を操る",
+    "likes": "宮沢賢治、美しいもの全般",
+    "dislikes": "運動",
+    "unit_lore": "Adhara",
+    "unit_names": [
+      "Adhara"
+    ],
+    "onsen_names": [
+      "花巻温泉"
+    ],
+    "coordinates": [
+      "39.4518, 141.0704"
+    ],
+    "release_date": "2017-03-17"
+  },
+  {
+    "source_id": "94",
+    "name_reading": "やまのかみ さつき",
+    "name_ja": "山の神皐月",
+    "name_en": "SATSUKI YAMANOKAMI",
+    "prefecture": "岩手県",
+    "illustrator": "紅茶畑",
+    "voice_actor": "仲谷明香",
+    "color_code": "#fac370",
+    "school_year": "高等部三年",
+    "club": "帰宅部（蔵王巴の執事）",
+    "birthday_month": 5,
+    "birthday_day": 23,
+    "constellation": "双子座",
+    "blood_type": "A型",
+    "height_cm": 165,
+    "hobby": "掃除（特に拭き掃除）",
+    "special_skill": "わんこそばの早＆大食い、リンゴの皮むき",
+    "likes": "わんこ蕎麦、鮎寿司",
+    "dislikes": "蔵王と離れ離れになること",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "山の神温泉"
+    ],
+    "coordinates": [
+      "39.4438, 141.0077"
+    ],
+    "release_date": "2018-03-20"
+  },
+  {
+    "source_id": "5",
+    "name_reading": "あきう ななこ",
+    "name_ja": "秋保那菜子",
+    "name_en": "NANAKO AKIU",
+    "prefecture": "宮城県",
+    "illustrator": "Tiv",
+    "voice_actor": "高橋花林",
+    "color_code": "#9bdc78",
+    "school_year": "高等部二年",
+    "club": "－",
+    "birthday_month": 5,
+    "birthday_day": 5,
+    "constellation": "牡牛座",
+    "blood_type": "A型",
+    "height_cm": 156,
+    "hobby": "ぬか漬けづくり、歴史を調べること",
+    "special_skill": "料理、裁縫、掃除",
+    "likes": "秋保おはぎ、牛タン、ずんだ餅",
+    "dislikes": "早いエスカレーター、喧嘩やもめ事",
+    "unit_lore": "SPRiNGS",
+    "unit_names": [
+      "SPRiNGS"
+    ],
+    "onsen_names": [
+      "秋保温泉"
+    ],
+    "coordinates": [
+      "38.2268, 140.7227"
+    ],
+    "release_date": "2017-01-27"
+  },
+  {
+    "source_id": "63",
+    "name_reading": "なるこ かづき",
+    "name_ja": "鳴子夏月",
+    "name_en": "KAZUKI NARUKO",
+    "prefecture": "宮城県",
+    "illustrator": "やどかり",
+    "voice_actor": "飯田友子",
+    "color_code": "#b3f985",
+    "school_year": "中等部一年",
+    "club": "サッカー部",
+    "birthday_month": 8,
+    "birthday_day": 26,
+    "constellation": "乙女座",
+    "blood_type": "B型",
+    "height_cm": 147,
+    "hobby": "こけし集め、ドッジボール",
+    "special_skill": "和太鼓、下駄天気占い（的中率99%）",
+    "likes": "こけし、小学生的な外遊び",
+    "dislikes": "日本史（義経が負けるところ）、勉強全般",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "鳴子温泉"
+    ],
+    "coordinates": [
+      "38.7268, 140.7299"
+    ],
+    "release_date": "2017-12-01"
+  },
+  {
+    "source_id": "95",
+    "name_reading": "さくなみ にちか",
+    "name_ja": "作並日果",
+    "name_en": "NICHIKA SAKUNAMI",
+    "prefecture": "宮城県",
+    "illustrator": "ダンミル",
+    "voice_actor": "赤尾ひかる",
+    "color_code": "#cc5d3a",
+    "school_year": "高等部二年",
+    "club": "文芸部",
+    "birthday_month": 4,
+    "birthday_day": 8,
+    "constellation": "牡羊座",
+    "blood_type": "B型",
+    "height_cm": 163,
+    "hobby": "漫画、読書、電車に乗ること",
+    "special_skill": "ウイスキーの銘柄を当てる",
+    "likes": "ウィスキー、三角油揚げ、ゴリラグッズ",
+    "dislikes": "騒音",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "作並温泉"
+    ],
+    "coordinates": [
+      "38.3322, 140.6147"
+    ],
+    "release_date": "2018-03-23"
+  },
+  {
+    "source_id": "115",
+    "name_reading": "まつしま なづき",
+    "name_ja": "松島名月",
+    "name_en": "NAZUKI MATSUSHIMA",
+    "prefecture": "宮城県",
+    "illustrator": "maruma",
+    "voice_actor": "永野愛理",
+    "color_code": "#7ecfb3",
+    "school_year": "高等部一年",
+    "club": "文芸部",
+    "birthday_month": 8,
+    "birthday_day": 15,
+    "constellation": "獅子座",
+    "blood_type": "A型",
+    "height_cm": 150,
+    "hobby": "松島の夜景を眺めること",
+    "special_skill": "心情を俳句で表現する",
+    "likes": "松尾芭蕉、牡蠣、笹かまぼこ",
+    "dislikes": "騒がしい場所",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "松島温泉"
+    ],
+    "coordinates": [
+      "38.3719, 141.0664"
+    ],
+    "release_date": "2018-12-20"
+  },
+  {
+    "source_id": "22",
+    "name_reading": "にゅうとう のどか",
+    "name_ja": "乳頭 和",
+    "name_en": "NODOKA NYUTO",
+    "prefecture": "秋田県",
+    "illustrator": "あずーる",
+    "voice_actor": "三上枝織",
+    "color_code": "#fcc2f5",
+    "school_year": "高等部一年",
+    "club": "帰宅部",
+    "birthday_month": 5,
+    "birthday_day": 23,
+    "constellation": "双子座",
+    "blood_type": "O型",
+    "height_cm": 153,
+    "hobby": "変装（コスプレ）",
+    "special_skill": "キノコ＆山菜狩り（知識量が半端ない）",
+    "likes": "いぶりがっこ、きりたんぽ、魔法少女、黒川姫楽",
+    "dislikes": "人混み",
+    "unit_lore": "Adhara",
+    "unit_names": [
+      "Adhara"
+    ],
+    "onsen_names": [
+      "乳頭温泉"
+    ],
+    "coordinates": [
+      "39.7987, 140.7817"
+    ],
+    "release_date": "2017-03-31"
+  },
+  {
+    "source_id": "70",
+    "name_reading": "たまがわ ゆりあ",
+    "name_ja": "玉川百合亜",
+    "name_en": "YURIA TAMAGAWA",
+    "prefecture": "秋田県",
+    "illustrator": "フカヒレ",
+    "voice_actor": "美波わかな",
+    "color_code": "#c7a5cc",
+    "school_year": "高等部三年",
+    "club": "合唱部",
+    "birthday_month": 11,
+    "birthday_day": 24,
+    "constellation": "射手座",
+    "blood_type": "O型",
+    "height_cm": 163,
+    "hobby": "岩盤浴",
+    "special_skill": "歌唱、人を癒すこと",
+    "likes": "鹿、蒸しきんつば",
+    "dislikes": "電子機器",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "玉川温泉"
+    ],
+    "coordinates": [
+      "39.9631, 140.7242"
+    ],
+    "release_date": "2017-12-26"
+  },
+  {
+    "source_id": "18",
+    "name_reading": "ぎんざん こゆき",
+    "name_ja": "銀山心雪",
+    "name_en": "KOYUKI GINZAN",
+    "prefecture": "山形県",
+    "illustrator": "なつめえり",
+    "voice_actor": "長縄まりあ",
+    "color_code": "#ffe800",
+    "school_year": "高等部一年",
+    "club": "奇術研究部",
+    "birthday_month": 11,
+    "birthday_day": 30,
+    "constellation": "射手座",
+    "blood_type": "A型",
+    "height_cm": 152,
+    "hobby": "勉強・アニメ鑑賞",
+    "special_skill": "天気予報",
+    "likes": "スイカの漬物、雪見露天風呂",
+    "dislikes": "海（水着になるのが恥ずかしい）",
+    "unit_lore": "LUSH STAR☆",
+    "unit_names": [
+      "LUSH STAR☆"
+    ],
+    "onsen_names": [
+      "銀山温泉"
+    ],
+    "coordinates": [
+      "38.4038, 140.5524"
+    ],
+    "release_date": "2017-05-26"
+  },
+  {
+    "source_id": "52",
+    "name_reading": "あつみ しづる",
+    "name_ja": "あつみ詩鶴",
+    "name_en": "SHIZURU ATSUMI",
+    "prefecture": "山形県",
+    "illustrator": "やすゆき",
+    "voice_actor": "中恵光城",
+    "color_code": "#91a6ba",
+    "school_year": "高等部一年",
+    "club": "手芸部",
+    "birthday_month": 10,
+    "birthday_day": 1,
+    "constellation": "天秤座",
+    "blood_type": "B型",
+    "height_cm": 157,
+    "hobby": "自室にこもって織物をする",
+    "special_skill": "手芸、そば打ち",
+    "likes": "あつみかぶ、元禄餅、シルクの服",
+    "dislikes": "恩知らず",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "あつみ温泉"
+    ],
+    "coordinates": [
+      "38.6158, 139.6068"
+    ],
+    "release_date": "2017-10-24"
+  },
+  {
+    "source_id": "88",
+    "name_reading": "ざおう ともえ",
+    "name_ja": "蔵王 巴",
+    "name_en": "TOMOE ZAO",
+    "prefecture": "山形県",
+    "illustrator": "Hiten",
+    "voice_actor": "秋場ゆり",
+    "color_code": "#e0f9f9",
+    "school_year": "高等部三年",
+    "club": "帰宅部",
+    "birthday_month": 10,
+    "birthday_day": 11,
+    "constellation": "天秤座",
+    "blood_type": "O型",
+    "height_cm": 163,
+    "hobby": "樹氷鑑賞、クロスカントリー",
+    "special_skill": "スキー、花笠踊り",
+    "likes": "玉こんにゃく、稲花餅",
+    "dislikes": "ひとりになること、家事全般",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "蔵王温泉"
+    ],
+    "coordinates": [
+      "38.1692, 140.3990"
+    ],
+    "release_date": "2018-02-27"
+  },
+  {
+    "source_id": "121",
+    "name_reading": "おのがわ こまち",
+    "name_ja": "小野川小町",
+    "name_en": "KOMACHI ONOGAWA",
+    "prefecture": "山形県",
+    "illustrator": "ほし",
+    "voice_actor": "村上奈津実",
+    "color_code": "#939a74",
+    "school_year": "高等部二年",
+    "club": "－",
+    "birthday_month": 9,
+    "birthday_day": 8,
+    "constellation": "乙女座",
+    "blood_type": "O型",
+    "height_cm": 150,
+    "hobby": "ほたるの観賞、かまくらでラーメンを食べる",
+    "special_skill": "和歌、妄想",
+    "likes": "猫、豆もやしラーメン、米沢牛、芍薬",
+    "dislikes": "烏の行水をする人",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "小野川温泉"
+    ],
+    "coordinates": [
+      "37.8796, 140.0547"
+    ],
+    "release_date": "2019-10-01"
+  },
+  {
+    "source_id": "126",
+    "name_reading": "かみのやま あん",
+    "name_ja": "かみのやま 庵",
+    "name_en": "AN KAMINOYAMA",
+    "prefecture": "山形県",
+    "illustrator": "甘城なつき",
+    "voice_actor": "進藤あまね",
+    "color_code": "#b4c84f",
+    "school_year": "高等部三年",
+    "club": "美食倶楽部（部長）",
+    "birthday_month": 2,
+    "birthday_day": 11,
+    "constellation": "水瓶座",
+    "blood_type": "B型",
+    "height_cm": 147,
+    "hobby": "アウトドア（キャンプ、サイクリング、ハイキング）、食べ合わせの研究",
+    "special_skill": "たくあん漬け作り、キャンプ飯",
+    "likes": "たくあん漬け、ラフランス、干し柿、鰻",
+    "dislikes": "予定を立てること、蚊",
+    "unit_lore": "VUCCA",
+    "unit_names": [
+      "VUCCA"
+    ],
+    "onsen_names": [
+      "かみのやま温泉"
+    ],
+    "coordinates": [
+      "38.1578, 140.2732"
+    ],
+    "release_date": "2023-02-28"
+  },
+  {
+    "source_id": "35",
+    "name_reading": "いわき あろは",
+    "name_ja": "いわきあろは",
+    "name_en": "ALOHA IWAKI",
+    "prefecture": "福島県",
+    "illustrator": "かれい",
+    "voice_actor": "大坪由佳",
+    "color_code": "#e15a5a",
+    "school_year": "高等部二年",
+    "club": "帰宅部",
+    "birthday_month": 8,
+    "birthday_day": 24,
+    "constellation": "乙女座",
+    "blood_type": "A型",
+    "height_cm": 157,
+    "hobby": "サーフィン、自転車で街ブラ",
+    "special_skill": "フラダンス",
+    "likes": "灯台から眺める夕日、トマト、常磐モノ",
+    "dislikes": "思い出の品がなくなる事、冷え切った寒さ",
+    "unit_lore": "OH YOU LADY?",
+    "unit_names": [
+      "OH YOU LADY?"
+    ],
+    "onsen_names": [
+      "いわき湯本温泉"
+    ],
+    "coordinates": [
+      "37.0062, 140.8496"
+    ],
+    "release_date": "2017-08-22"
+  },
+  {
+    "source_id": "61",
+    "name_reading": "いいざか まひろ",
+    "name_ja": "飯坂真尋",
+    "name_en": "MAHIRO IIZAKA",
+    "prefecture": "福島県",
+    "illustrator": "有坂あこ",
+    "voice_actor": "吉岡茉祐",
+    "color_code": "#98d98e",
+    "school_year": "高等部二年",
+    "club": "空手部",
+    "birthday_month": 2,
+    "birthday_day": 14,
+    "constellation": "水瓶座",
+    "blood_type": "B型",
+    "height_cm": 160,
+    "hobby": "くだもの狩り",
+    "special_skill": "和太鼓",
+    "likes": "飯坂ラーメン、円盤餃子、ラジウム玉子、インデアン",
+    "dislikes": "風邪、細かい決まり事",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "飯坂温泉"
+    ],
+    "coordinates": [
+      "37.8320, 140.4530"
+    ],
+    "release_date": "2017-11-24"
+  },
+  {
+    "source_id": "71",
+    "name_reading": "ひがしやま きりか",
+    "name_ja": "東山季利花",
+    "name_en": "KIRIKA HIGASHIYAMA",
+    "prefecture": "福島県",
+    "illustrator": "かる",
+    "voice_actor": "馬渕由妃",
+    "color_code": "#ff7d41",
+    "school_year": "中等部三年",
+    "club": "剣道部",
+    "birthday_month": 5,
+    "birthday_day": 31,
+    "constellation": "双子座",
+    "blood_type": "A型",
+    "height_cm": 150,
+    "hobby": "剣術稽古、幕末の史実調査",
+    "special_skill": "盆踊り、寒中水泳",
+    "likes": "水ようかん",
+    "dislikes": "スナック菓子やジュース（武士らしくないためだが、実は好き）",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "東山温泉"
+    ],
+    "coordinates": [
+      "37.4777, 139.9627"
+    ],
+    "release_date": "2017-12-29"
+  },
+  {
+    "source_id": "108",
+    "name_reading": "ばんだいあたみ はぎ",
+    "name_ja": "磐梯熱海 萩",
+    "name_en": "HAGI BANDAIATAMI",
+    "prefecture": "福島県",
+    "illustrator": "珈琲貴族",
+    "voice_actor": "津田美波",
+    "color_code": "#00a0f0",
+    "school_year": "高等部二年",
+    "club": "帰宅部",
+    "birthday_month": 2,
+    "birthday_day": 19,
+    "constellation": "魚座",
+    "blood_type": "A型",
+    "height_cm": 152,
+    "hobby": "ホッケー観戦・音楽鑑賞",
+    "special_skill": "アイススケート",
+    "likes": "薄い皮の饅頭、カフェオレ",
+    "dislikes": "雨（雪や氷が解けるから）",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "磐梯熱海温泉"
+    ],
+    "coordinates": [
+      "37.4823, 140.2712"
+    ],
+    "release_date": "2018-07-03"
+  },
+  {
+    "source_id": "123",
+    "name_reading": "にっちゅう さゆり",
+    "name_ja": "日中早百合",
+    "name_en": "SAYURI NICCHU",
+    "prefecture": "福島県",
+    "illustrator": "裕",
+    "voice_actor": "春野 杏",
+    "color_code": "#f4b3c2",
+    "school_year": "中等部三年",
+    "club": "剣道部",
+    "birthday_month": 6,
+    "birthday_day": 6,
+    "constellation": "双子座",
+    "blood_type": "O型",
+    "height_cm": 154,
+    "hobby": "ぬる湯で長湯、ダム散歩、朝ラー",
+    "special_skill": "かまくら作り、スケールの大きな人",
+    "likes": "ぬる湯、喜多方ラーメン、ヒメサユリ",
+    "dislikes": "スケールの小さな人",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "日中温泉"
+    ],
+    "coordinates": [
+      "37.7517, 139.9054"
+    ],
+    "release_date": "2021-10-01"
+  },
+  {
+    "source_id": "40",
+    "name_reading": "だいご くれは",
+    "name_ja": "大子紅葉",
+    "name_en": "KUREHA DAIGO",
+    "prefecture": "茨城県",
+    "illustrator": "黒茶色のねこ",
+    "voice_actor": "石橋 桃",
+    "color_code": "#d8514b",
+    "school_year": "中等部三年",
+    "club": "ワンダーフォーゲル部",
+    "birthday_month": 10,
+    "birthday_day": 19,
+    "constellation": "天秤座",
+    "blood_type": "AB型",
+    "height_cm": 161,
+    "hobby": "キャンプ、季節ごとの袋田の滝めぐり",
+    "special_skill": "アイスクライム、野宿、鮎のつかみ取り",
+    "likes": "ビール、鮎、大自然",
+    "dislikes": "おしゃれな店",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "大子温泉"
+    ],
+    "coordinates": [
+      "36.7774, 140.3571"
+    ],
+    "release_date": "2017-09-08"
+  },
+  {
+    "source_id": "13",
+    "name_reading": "きぬがわ ひなた",
+    "name_ja": "鬼怒川日向",
+    "name_en": "HINATA KINUGAWA",
+    "prefecture": "栃木県",
+    "illustrator": "かんざきひろ",
+    "voice_actor": "富田美憂",
+    "color_code": "#ffa500",
+    "school_year": "高等部一年",
+    "club": "－",
+    "birthday_month": 4,
+    "birthday_day": 17,
+    "constellation": "牡羊座",
+    "blood_type": "B型",
+    "height_cm": 155,
+    "hobby": "高い所に登って昼寝、アスレチックジム",
+    "special_skill": "パルクール、ダンス",
+    "likes": "栗入り饅頭",
+    "dislikes": "嘘をつくこと、トマト",
+    "unit_lore": "AKATSUKI",
+    "unit_names": [
+      "AKATSUKI"
+    ],
+    "onsen_names": [
+      "鬼怒川温泉"
+    ],
+    "coordinates": [
+      "36.8233, 139.7124"
+    ],
+    "release_date": "2017-05-12"
+  },
+  {
+    "source_id": "39",
+    "name_reading": "なす いちよ",
+    "name_ja": "那須一与",
+    "name_en": "ICHIYO NASU",
+    "prefecture": "栃木県",
+    "illustrator": "necömi",
+    "voice_actor": "佐藤 舞",
+    "color_code": "#d46a78",
+    "school_year": "高等部三年",
+    "club": "弓道部",
+    "birthday_month": 9,
+    "birthday_day": 10,
+    "constellation": "乙女座",
+    "blood_type": "A型",
+    "height_cm": 158,
+    "hobby": "音楽＆映画鑑賞、読書",
+    "special_skill": "弓道、料理",
+    "likes": "すいとん、高原野菜、弓道着の匂い",
+    "dislikes": "たぬき、完璧主義者",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "那須温泉"
+    ],
+    "coordinates": [
+      "37.0974, 140.0007"
+    ],
+    "release_date": "2017-09-05"
+  },
+  {
+    "source_id": "42",
+    "name_reading": "しおばら やや",
+    "name_ja": "塩原八弥",
+    "name_en": "YAYA SHIOBARA",
+    "prefecture": "栃木県",
+    "illustrator": "望月椎那",
+    "voice_actor": "澤田美晴",
+    "color_code": "#bcffbc",
+    "school_year": "中等部三年",
+    "club": "帰宅部",
+    "birthday_month": 11,
+    "birthday_day": 11,
+    "constellation": "蠍座",
+    "blood_type": "O型",
+    "height_cm": 152,
+    "hobby": "サッカー観戦、面白いこと探し",
+    "special_skill": "なんでも自然に着こなせる、利きとて焼",
+    "likes": "塩原高原の大根、乳製品、スープ入り焼そば",
+    "dislikes": "退屈",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "塩原温泉"
+    ],
+    "coordinates": [
+      "36.9694, 139.8224"
+    ],
+    "release_date": "2017-09-15"
+  },
+  {
+    "source_id": "3",
+    "name_reading": "くさつ ゆいな",
+    "name_ja": "草津結衣奈",
+    "name_en": "YUINA KUSATSU",
+    "prefecture": "群馬県",
+    "illustrator": "紅緒",
+    "voice_actor": "高田憂希",
+    "color_code": "#f2dc5a",
+    "school_year": "高等部二年",
+    "club": "－",
+    "birthday_month": 4,
+    "birthday_day": 1,
+    "constellation": "牡羊座",
+    "blood_type": "B型",
+    "height_cm": 155,
+    "hobby": "食べ歩き、面白いこと",
+    "special_skill": "利き饅頭、湯もみ",
+    "likes": "温泉饅頭、まいたけ天ざるそば",
+    "dislikes": "パクチー、辛い物",
+    "unit_lore": "SPRiNGS",
+    "unit_names": [
+      "SPRiNGS"
+    ],
+    "onsen_names": [
+      "草津温泉"
+    ],
+    "coordinates": [
+      "36.6228, 138.5967"
+    ],
+    "release_date": "2016-11-04"
+  },
+  {
+    "source_id": "27",
+    "name_reading": "いかほ はな",
+    "name_ja": "伊香保葉凪",
+    "name_en": "HANA IKAHO",
+    "prefecture": "群馬県",
+    "illustrator": "藤真拓哉",
+    "voice_actor": "茜屋日海夏",
+    "color_code": "#f7c7c9",
+    "school_year": "高等部二年",
+    "club": "手芸部",
+    "birthday_month": 9,
+    "birthday_day": 18,
+    "constellation": "乙女座",
+    "blood_type": "A型",
+    "height_cm": 156,
+    "hobby": "牧場にいる動物の世話、乗馬、ゴルフ",
+    "special_skill": "射的、編み物",
+    "likes": "湯の花饅頭、水沢うどん",
+    "dislikes": "わさび",
+    "unit_lore": "petit corolla",
+    "unit_names": [
+      "petit corolla"
+    ],
+    "onsen_names": [
+      "伊香保温泉"
+    ],
+    "coordinates": [
+      "36.4986, 138.9177"
+    ],
+    "release_date": "2017-03-24"
+  },
+  {
+    "source_id": "62",
+    "name_reading": "まんざ ちとせ",
+    "name_ja": "万座千斗星",
+    "name_en": "CHITOSE MANZA",
+    "prefecture": "群馬県",
+    "illustrator": "和錆",
+    "voice_actor": "井澤美香子",
+    "color_code": "#eaedf7",
+    "school_year": "高等部三年",
+    "club": "スキー部・天文部",
+    "birthday_month": 11,
+    "birthday_day": 21,
+    "constellation": "蠍座",
+    "blood_type": "B型",
+    "height_cm": 157,
+    "hobby": "星を見ること",
+    "special_skill": "スキー全般",
+    "likes": "ブルーベリー、スキーの難コース",
+    "dislikes": "曇り空、悪天候",
+    "unit_lore": "OH YOU LADY?",
+    "unit_names": [
+      "OH YOU LADY?"
+    ],
+    "onsen_names": [
+      "万座温泉"
+    ],
+    "coordinates": [
+      "36.6381, 138.5125"
+    ],
+    "release_date": "2017-11-28"
+  },
+  {
+    "source_id": "82",
+    "name_reading": "しま はるか",
+    "name_ja": "四万治佳",
+    "name_en": "HARUKA SHIMA",
+    "prefecture": "群馬県",
+    "illustrator": "ふーみ",
+    "voice_actor": "小山百代",
+    "color_code": "#0088cc",
+    "school_year": "高等部二年",
+    "club": "釣り部",
+    "birthday_month": 11,
+    "birthday_day": 14,
+    "constellation": "蠍座",
+    "blood_type": "B型",
+    "height_cm": 161,
+    "hobby": "釣り",
+    "special_skill": "治療",
+    "likes": "ねぎ",
+    "dislikes": "人が傷つくこと",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "四万温泉"
+    ],
+    "coordinates": [
+      "36.6864, 138.7737"
+    ],
+    "release_date": "2018-02-06"
+  },
+  {
+    "source_id": "101",
+    "name_reading": "みなかみ りこ",
+    "name_ja": "水上凛心",
+    "name_en": "RIKO MINAKAMI",
+    "prefecture": "群馬県",
+    "illustrator": "たかやKi",
+    "voice_actor": "小倉 唯",
+    "color_code": "#f0b1c6",
+    "school_year": "高等部二年",
+    "club": "？？？",
+    "birthday_month": 3,
+    "birthday_day": 3,
+    "constellation": "魚座",
+    "blood_type": "A型",
+    "height_cm": 162,
+    "hobby": "ラフティング、スノーシュー",
+    "special_skill": "ステージパフォーマンス",
+    "likes": "ダムカレー",
+    "dislikes": "怠惰",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "水上温泉"
+    ],
+    "coordinates": [
+      "36.7788, 138.9654"
+    ],
+    "release_date": "2018-04-13"
+  },
+  {
+    "source_id": "103",
+    "name_reading": "ちちぶ まつり",
+    "name_ja": "秩父美祭",
+    "name_en": "MATSURI CHICHIBU",
+    "prefecture": "埼玉県",
+    "illustrator": "ぼに〜",
+    "voice_actor": "稲川英里",
+    "color_code": "#f6ac49",
+    "school_year": "高等部二年",
+    "club": "合唱部",
+    "birthday_month": 12,
+    "birthday_day": 3,
+    "constellation": "射手座",
+    "blood_type": "O型",
+    "height_cm": 159,
+    "hobby": "花火を見ること、三角関係の小説を読むこと",
+    "special_skill": "和太鼓",
+    "likes": "豚肉の味噌漬け",
+    "dislikes": "ふんどし姿を見られること",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "秩父温泉"
+    ],
+    "coordinates": [
+      "35.9894, 139.0841"
+    ],
+    "release_date": "2018-06-12"
+  },
+  {
+    "source_id": "55",
+    "name_reading": "かもがわ まりん",
+    "name_ja": "鴨川茉凛",
+    "name_en": "MARIN KAMOGAWA",
+    "prefecture": "千葉県",
+    "illustrator": "Go-1",
+    "voice_actor": "井上ほの花",
+    "color_code": "#aafff9",
+    "school_year": "中等部二年",
+    "club": "水泳部",
+    "birthday_month": 4,
+    "birthday_day": 6,
+    "constellation": "牡羊座",
+    "blood_type": "O型",
+    "height_cm": 163,
+    "hobby": "マリンスポーツ、水族館めぐり",
+    "special_skill": "サーフィン、フライボード、運動全般",
+    "likes": "おらが丼、びわゼリー",
+    "dislikes": "勤労、勉強、台風",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "鴨川温泉"
+    ],
+    "coordinates": [
+      "35.0961, 140.1035"
+    ],
+    "release_date": "2017-11-03"
+  },
+  {
+    "source_id": "116",
+    "name_reading": "みなみぼうそう ひゆみ",
+    "name_ja": "南房総日由美",
+    "name_en": "HIYUMI MINAMIBOSO",
+    "prefecture": "千葉県",
+    "illustrator": "ろうか",
+    "voice_actor": "徳井青空",
+    "color_code": "#ffc0cb",
+    "school_year": "中等部三年",
+    "club": "文芸部",
+    "birthday_month": 1,
+    "birthday_day": 31,
+    "constellation": "水瓶座",
+    "blood_type": "O型",
+    "height_cm": 151,
+    "hobby": "小説を書くこと、森林浴、犬の散歩",
+    "special_skill": "地引網",
+    "likes": "伊勢海老、なめろう、房州みかん",
+    "dislikes": "締め切り",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "南房総温泉郷"
+    ],
+    "coordinates": [
+      "34.9758, 139.9576"
+    ],
+    "release_date": "2019-01-18"
+  },
+  {
+    "source_id": "133",
+    "name_reading": "しらこ ひまり",
+    "name_ja": "白子ひまり",
+    "name_en": "HIMARI SHIRAKO",
+    "prefecture": "千葉県",
+    "illustrator": "teffish",
+    "voice_actor": "来栖りん",
+    "color_code": "#96ffea",
+    "school_year": "高等部三年生",
+    "club": "テニス部",
+    "birthday_month": 1,
+    "birthday_day": 13,
+    "constellation": "山羊座",
+    "blood_type": "A型",
+    "height_cm": 157,
+    "hobby": "テニス、海釣り",
+    "special_skill": "手洗い、うがい",
+    "likes": "九十九里浜、太陽、イワシのゴマ漬け",
+    "dislikes": "辛いたまねぎ、雨、先の読めない人",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "白子温泉"
+    ],
+    "coordinates": [
+      "35.4301, 140.3930"
+    ],
+    "release_date": "2025-04-01"
+  },
+  {
+    "source_id": "66",
+    "name_reading": "おおてまち りりん",
+    "name_ja": "大手町梨稟",
+    "name_en": "RIRIN OTEMACHI",
+    "prefecture": "東京都",
+    "illustrator": "ベコ太郎",
+    "voice_actor": "楠木ともり",
+    "color_code": "#fff080",
+    "school_year": "中等部一年",
+    "club": "帰宅部",
+    "birthday_month": 5,
+    "birthday_day": 27,
+    "constellation": "双子座",
+    "blood_type": "B型",
+    "height_cm": 143,
+    "hobby": "江戸史跡探索、エステ、ジム通い",
+    "special_skill": "新しいことに挑戦すること、マカロン作り",
+    "likes": "東京の夜景、皇居ラン",
+    "dislikes": "電車やバスの待ち時間が長いこと。",
+    "unit_lore": "ソロプロジェクト",
+    "unit_names": [],
+    "onsen_names": [
+      "大手町温泉"
+    ],
+    "coordinates": [
+      "35.6885, 139.7645"
+    ],
+    "release_date": "2017-12-12"
+  },
+  {
+    "source_id": "4",
+    "name_reading": "はこね さや",
+    "name_ja": "箱根彩耶",
+    "name_en": "SAYA HAKONE",
+    "prefecture": "神奈川県",
+    "illustrator": "玖条イチソ",
+    "voice_actor": "長江里加",
+    "color_code": "#b4a8e6",
+    "school_year": "高等部二年",
+    "club": "－",
+    "birthday_month": 12,
+    "birthday_day": 25,
+    "constellation": "山羊座",
+    "blood_type": "A型",
+    "height_cm": 162,
+    "hobby": "登山",
+    "special_skill": "日舞、薙刀",
+    "likes": "生湯葉、干物",
+    "dislikes": "でっかい虫、足がいっぱいある虫",
+    "unit_lore": "SPRiNGS",
+    "unit_names": [
+      "SPRiNGS"
+    ],
+    "onsen_names": [
+      "箱根温泉"
+    ],
+    "coordinates": [
+      "35.2315, 139.1069"
+    ],
+    "release_date": "2016-12-02"
+  },
+  {
+    "source_id": "36",
+    "name_reading": "ゆがわら いろは",
+    "name_ja": "湯河原伊露羽",
+    "name_en": "IROHA YUGAWARA",
+    "prefecture": "神奈川県",
+    "illustrator": "40原",
+    "voice_actor": "大和田仁美",
+    "color_code": "#a69abd",
+    "school_year": "高等部三年",
+    "club": "文芸部",
+    "birthday_month": 2,
+    "birthday_day": 9,
+    "constellation": "水瓶座",
+    "blood_type": "B型",
+    "height_cm": 155,
+    "hobby": "読書、たぬきときつねの観察",
+    "special_skill": "詩作、傑作文学の引用",
+    "likes": "みかん、夏目漱石、国木田独歩",
+    "dislikes": "騒がしい状況",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "湯河原温泉"
+    ],
+    "coordinates": [
+      "35.1453, 139.0744"
+    ],
+    "release_date": "2017-08-25"
+  },
+  {
+    "source_id": "65",
+    "name_reading": "ごうら かんな",
+    "name_ja": "強羅かんな",
+    "name_en": "KANNA GOHRA",
+    "prefecture": "神奈川県",
+    "illustrator": "UGUME",
+    "voice_actor": "前田佳織里",
+    "color_code": "#7b76af",
+    "school_year": "高等部一年",
+    "club": "アニメーション研究会",
+    "birthday_month": 8,
+    "birthday_day": 16,
+    "constellation": "獅子座",
+    "blood_type": "B型",
+    "height_cm": 152,
+    "hobby": "温泉むすめの歓迎",
+    "special_skill": "手料理、おもてなし、ゲーム",
+    "likes": "銀豆腐、アイドル",
+    "dislikes": "一人きりの休日",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "強羅温泉"
+    ],
+    "coordinates": [
+      "35.2488, 139.0484"
+    ],
+    "release_date": "2017-12-08"
+  },
+  {
+    "source_id": "119",
+    "name_reading": "せんごくはら みかさ",
+    "name_ja": "仙石原三香沙",
+    "name_en": "MIKASA SENGOKUHARA",
+    "prefecture": "神奈川県",
+    "illustrator": "三つ葉ちょこ",
+    "voice_actor": "三澤紗千香",
+    "color_code": "#fddd92",
+    "school_year": "中等部二年",
+    "club": "－",
+    "birthday_month": 3,
+    "birthday_day": 13,
+    "constellation": "魚座",
+    "blood_type": "AB型",
+    "height_cm": 148,
+    "hobby": "サバイバルキャンプ、ガラス細工づくり",
+    "special_skill": "ゆでたまごの早むき",
+    "likes": "黒たまご、よもぎだんご",
+    "dislikes": "目ヂカラのある人（怖い）",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "仙石原温泉"
+    ],
+    "coordinates": [
+      "35.2637, 139.0152"
+    ],
+    "release_date": "2019-06-28"
+  },
+  {
+    "source_id": "25",
+    "name_reading": "つきおか くるみ",
+    "name_ja": "月岡来瑠碧",
+    "name_en": "KURUMI TSUKIOKA",
+    "prefecture": "新潟県",
+    "illustrator": "月神るな",
+    "voice_actor": "西田望見",
+    "color_code": "#90ee90",
+    "school_year": "高等部二年",
+    "club": "帰宅部",
+    "birthday_month": 8,
+    "birthday_day": 31,
+    "constellation": "乙女座",
+    "blood_type": "B型",
+    "height_cm": 162,
+    "hobby": "宝石を見てうっとりすること",
+    "special_skill": "アクセサリーのデザイン",
+    "likes": "ガラス細工、はちみつ、黒川姫楽",
+    "dislikes": "倹約",
+    "unit_lore": "Adhara",
+    "unit_names": [
+      "Adhara"
+    ],
+    "onsen_names": [
+      "月岡温泉"
+    ],
+    "coordinates": [
+      "37.8803, 139.3141"
+    ],
+    "release_date": "2017-06-30"
+  },
+  {
+    "source_id": "76",
+    "name_reading": "えちごゆざわ　かすみ",
+    "name_ja": "越後湯沢かすみ",
+    "name_en": "KASUMI ECHIGO-YUZAWA",
+    "prefecture": "新潟県",
+    "illustrator": "おちゃう",
+    "voice_actor": "東城日沙子",
+    "color_code": "#eaf4fc",
+    "school_year": "高等部三年",
+    "club": "？？？",
+    "birthday_month": 6,
+    "birthday_day": 12,
+    "constellation": "双子座",
+    "blood_type": "AB型",
+    "height_cm": 160,
+    "hobby": "謎",
+    "special_skill": "芸事",
+    "likes": "利き酒（日本酒）、笹だんご、へぎそば",
+    "dislikes": "他人に深入りすること",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "越後湯沢温泉"
+    ],
+    "coordinates": [
+      "36.9358, 138.8087"
+    ],
+    "release_date": "2018-01-16"
+  },
+  {
+    "source_id": "90",
+    "name_reading": "あかくら ちさき",
+    "name_ja": "赤倉茅咲",
+    "name_en": "CHISAKI AKAKURA",
+    "prefecture": "新潟県",
+    "illustrator": "憂姫はぐれ",
+    "voice_actor": "古川由利奈",
+    "color_code": "#be627c",
+    "school_year": "高等部三年",
+    "club": "スキー部",
+    "birthday_month": 8,
+    "birthday_day": 16,
+    "constellation": "獅子座",
+    "blood_type": "A型",
+    "height_cm": 159,
+    "hobby": "絵（特に日本画）を描くこと、秘湯めぐり",
+    "special_skill": "利き温泉、スキー",
+    "likes": "レッド焼きそば、かんずり",
+    "dislikes": "素直な人、お米がない場所",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "赤倉温泉"
+    ],
+    "coordinates": [
+      "36.8915, 138.1774"
+    ],
+    "release_date": "2018-03-06"
+  },
+  {
+    "source_id": "104",
+    "name_reading": "まつのやま たなみ",
+    "name_ja": "松之山棚美",
+    "name_en": "TANAMI MATSUNOYAMA",
+    "prefecture": "新潟県",
+    "illustrator": "鍋島テツヒロ",
+    "voice_actor": "石原夏織",
+    "color_code": "#a57878",
+    "school_year": "高等部二年",
+    "club": "演劇部（メイク担当）",
+    "birthday_month": 1,
+    "birthday_day": 15,
+    "constellation": "山羊座",
+    "blood_type": "B型",
+    "height_cm": 159,
+    "hobby": "コスメ集め",
+    "special_skill": "メイク、雪遊び（スノーカヤックやエアボート）",
+    "likes": "美容に関すること",
+    "dislikes": "都会の喧騒",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "松之山温泉"
+    ],
+    "coordinates": [
+      "37.0647, 138.5991"
+    ],
+    "release_date": "2018-06-19"
+  },
+  {
+    "source_id": "68",
+    "name_reading": "うなづき あかね",
+    "name_ja": "宇奈月明嶺",
+    "name_en": "AKANE UNAZUKI",
+    "prefecture": "富山県",
+    "illustrator": "まっくすめろん",
+    "voice_actor": "黒木ほの香",
+    "color_code": "#f6ae54",
+    "school_year": "中等部三年",
+    "club": "合唱部",
+    "birthday_month": 11,
+    "birthday_day": 28,
+    "constellation": "射手座",
+    "blood_type": "B型",
+    "height_cm": 158,
+    "hobby": "ダム巡り、お祭りに行くこと、歌うこと",
+    "special_skill": "盆踊り、スノースクート",
+    "likes": "かまぼこ、お酒全般、お祭り、花火",
+    "dislikes": "権利の濫用（みんな仲良く）",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "宇奈月温泉"
+    ],
+    "coordinates": [
+      "36.8171, 137.5827"
+    ],
+    "release_date": "2017-12-19"
+  },
+  {
+    "source_id": "17",
+    "name_reading": "わくら まな",
+    "name_ja": "和倉雅奈",
+    "name_en": "MANA WAKURA",
+    "prefecture": "石川県",
+    "illustrator": "一色",
+    "voice_actor": "戸田めぐみ",
+    "color_code": "#ba55d3",
+    "school_year": "高等部三年",
+    "club": "奇術研究部",
+    "birthday_month": 11,
+    "birthday_day": 30,
+    "constellation": "射手座",
+    "blood_type": "A型",
+    "height_cm": 159,
+    "hobby": "晩酌、料理研究",
+    "special_skill": "料理（料理研究家レベル）",
+    "likes": "「ありがとう」という感謝の言葉",
+    "dislikes": "下品で粗暴な振る舞い",
+    "unit_lore": "LUSH STAR☆",
+    "unit_names": [
+      "LUSH STAR☆"
+    ],
+    "onsen_names": [
+      "和倉温泉"
+    ],
+    "coordinates": [
+      "37.0868, 136.9186"
+    ],
+    "release_date": "2017-04-21"
+  },
+  {
+    "source_id": "73",
+    "name_reading": "やまなか　そらら",
+    "name_ja": "山中そらら",
+    "name_en": "SORARA YAMANAKA",
+    "prefecture": "石川県",
+    "illustrator": "天三月",
+    "voice_actor": "藍原ことみ",
+    "color_code": "#d68157",
+    "school_year": "高等部二年",
+    "club": "日本舞踊部",
+    "birthday_month": 9,
+    "birthday_day": 18,
+    "constellation": "乙女座",
+    "blood_type": "A型",
+    "height_cm": 169,
+    "hobby": "橋で佇むこと、少年漫画を読むこと",
+    "special_skill": "山中座の四季の舞い",
+    "likes": "橋で佇むこと、秋（季節）",
+    "dislikes": "注目されること",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "山中温泉"
+    ],
+    "coordinates": [
+      "36.2519, 136.3743"
+    ],
+    "release_date": "2018-01-05"
+  },
+  {
+    "source_id": "99",
+    "name_reading": "やましろ やた",
+    "name_ja": "山代八咫",
+    "name_en": "YATA YAMASHIRO",
+    "prefecture": "石川県",
+    "illustrator": "かるたも",
+    "voice_actor": "星希成奏",
+    "color_code": "#808780",
+    "school_year": "中等部二年",
+    "club": "帰宅部",
+    "birthday_month": 3,
+    "birthday_day": 10,
+    "constellation": "魚座",
+    "blood_type": "AB型",
+    "height_cm": 143,
+    "hobby": "自分磨き",
+    "special_skill": "陶芸、書道、絵画",
+    "likes": "パフェ",
+    "dislikes": "俗世",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "山代温泉"
+    ],
+    "coordinates": [
+      "36.2854, 136.3653"
+    ],
+    "release_date": "2018-04-06"
+  },
+  {
+    "source_id": "135",
+    "name_reading": "わじま かさね",
+    "name_ja": "輪島かさね",
+    "name_en": "KASANE WAJIMA",
+    "prefecture": "石川県",
+    "illustrator": "スコッティ",
+    "voice_actor": "大西亜玖璃",
+    "color_code": "#e6dd7a",
+    "school_year": "高等部二年生",
+    "club": "美術部",
+    "birthday_month": 10,
+    "birthday_day": 5,
+    "constellation": "天秤座",
+    "blood_type": "AB型",
+    "height_cm": 152,
+    "hobby": "工芸品づくり、輪島塗集め、みんなで何かを作り上げること",
+    "special_skill": "潜水、早起き",
+    "likes": "輪島塗、ツルツルしたもの、かかし（揚げ物）、水ようかん",
+    "dislikes": "トンビ、一人でものづくりをすること",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "輪島温泉"
+    ],
+    "coordinates": [
+      "37.3907, 136.8994"
+    ],
+    "release_date": "2025-09-22"
+  },
+  {
+    "source_id": "79",
+    "name_reading": "あわら こうめ",
+    "name_ja": "芦原小梅",
+    "name_en": "KOUME AWARA",
+    "prefecture": "福井県",
+    "illustrator": "Nardack",
+    "voice_actor": "相良茉優",
+    "color_code": "#cc7eb1",
+    "school_year": "高等部三年",
+    "club": "映画研究会",
+    "birthday_month": 1,
+    "birthday_day": 16,
+    "constellation": "山羊座",
+    "blood_type": "A型",
+    "height_cm": 154,
+    "hobby": "全国の温泉のトリビア調べ、カヌー",
+    "special_skill": "各地方の温むすの名前は全て言える",
+    "likes": "越前ガニ、トマト、メロン",
+    "dislikes": "火、火を使う料理",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "あわら温泉"
+    ],
+    "coordinates": [
+      "36.2250, 136.1943"
+    ],
+    "release_date": "2018-01-26"
+  },
+  {
+    "source_id": "45",
+    "name_reading": "いさわ こう",
+    "name_ja": "石和 紅",
+    "name_en": "KOU ISAWA",
+    "prefecture": "山梨県",
+    "illustrator": "しらたま",
+    "voice_actor": "秦 佐和子",
+    "color_code": "#d6519c",
+    "school_year": "中等部三年",
+    "club": "帰宅部",
+    "birthday_month": 1,
+    "birthday_day": 16,
+    "constellation": "山羊座",
+    "blood_type": "A型",
+    "height_cm": 144,
+    "hobby": "歴史探訪（戦国時代好き）、ワイナリー巡り",
+    "special_skill": "利きワイン、ワイン造り、歴史語り",
+    "likes": "赤ワイン、わさび漬け、桃",
+    "dislikes": "牛乳、ピーマン",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "石和温泉"
+    ],
+    "coordinates": [
+      "35.8120, 138.6215"
+    ],
+    "release_date": "2017-09-26"
+  },
+  {
+    "source_id": "59",
+    "name_reading": "かわぐちこ たかみ",
+    "name_ja": "河口湖多佳美",
+    "name_en": "TAKAMI KAWAGUCHIKO",
+    "prefecture": "山梨県",
+    "illustrator": "遠坂あさぎ",
+    "voice_actor": "大西沙織",
+    "color_code": "#f9d687",
+    "school_year": "高等部一年",
+    "club": "ワンダーフォーゲル部",
+    "birthday_month": 2,
+    "birthday_day": 23,
+    "constellation": "魚座",
+    "blood_type": "B型",
+    "height_cm": 167,
+    "hobby": "登山、逆さ富士の写生",
+    "special_skill": "長時間の逆立ち、菜の花の栽培",
+    "likes": "富士山、信玄餅",
+    "dislikes": "2番以下の順位",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "河口湖温泉"
+    ],
+    "coordinates": [
+      "35.4983, 138.7692"
+    ],
+    "release_date": "2017-11-17"
+  },
+  {
+    "source_id": "127",
+    "name_reading": "やまなかこ しのぶ",
+    "name_ja": "山中湖 忍",
+    "name_en": "SHINOBU YAMANAKAKO",
+    "prefecture": "山梨県",
+    "illustrator": "あるてら",
+    "voice_actor": "河野ひより",
+    "color_code": "#dee0ea",
+    "school_year": "高等部三年",
+    "club": "テニス部",
+    "birthday_month": 6,
+    "birthday_day": 22,
+    "constellation": "蟹座",
+    "blood_type": "B型",
+    "height_cm": 168,
+    "hobby": "風景写真の撮影、テニス、釣り",
+    "special_skill": "狙った時間にパッと起きること",
+    "likes": "富士山、わかさぎ料理、果物、自分だけの時間",
+    "dislikes": "言葉での表現、暑い日",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "山中湖温泉"
+    ],
+    "coordinates": [
+      "35.4301, 138.8424"
+    ],
+    "release_date": "2023-05-12"
+  },
+  {
+    "source_id": "23",
+    "name_reading": "しらほね ともえ",
+    "name_ja": "白骨朋依",
+    "name_en": "TOMOE SHIRAHONE",
+    "prefecture": "長野県",
+    "illustrator": "ゆらん",
+    "voice_actor": "新田ひより",
+    "color_code": "#f5f5f5",
+    "school_year": "高等部二年",
+    "club": "帰宅部",
+    "birthday_month": 12,
+    "birthday_day": 22,
+    "constellation": "山羊座",
+    "blood_type": "A型",
+    "height_cm": 158,
+    "hobby": "ライブに行くこと、飲泉",
+    "special_skill": "モッシュ＆ダイブ、温泉がゆを作る",
+    "likes": "信州そば、黒川姫楽",
+    "dislikes": "詮索されること（キャラ作りがバレる）",
+    "unit_lore": "Adhara",
+    "unit_names": [
+      "Adhara"
+    ],
+    "onsen_names": [
+      "白骨温泉"
+    ],
+    "coordinates": [
+      "36.1525, 137.6268"
+    ],
+    "release_date": "2017-04-28"
+  },
+  {
+    "source_id": "44",
+    "name_reading": "のざわ なな",
+    "name_ja": "野沢菜々",
+    "name_en": "NANA NOZAWA",
+    "prefecture": "長野県",
+    "illustrator": "エイチ",
+    "voice_actor": "桃河りか",
+    "color_code": "#ffed51",
+    "school_year": "高等部三年",
+    "club": "スキー部",
+    "birthday_month": 4,
+    "birthday_day": 13,
+    "constellation": "牡羊座",
+    "blood_type": "AB型",
+    "height_cm": 136,
+    "hobby": "スキー",
+    "special_skill": "湯たんぽ代わりになること",
+    "likes": "野沢菜料理、スキー",
+    "dislikes": "和が乱されること",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "野沢温泉"
+    ],
+    "coordinates": [
+      "36.9221, 138.4455"
+    ],
+    "release_date": "2017-09-22"
+  },
+  {
+    "source_id": "72",
+    "name_reading": "ひるがみ　よぞら",
+    "name_ja": "昼神夜空",
+    "name_en": "YOZORA HIRUGAMI",
+    "prefecture": "長野県",
+    "illustrator": "じじ",
+    "voice_actor": "岩井映美里",
+    "color_code": "#ffcec6",
+    "school_year": "高等部三年",
+    "club": "天文部",
+    "birthday_month": 6,
+    "birthday_day": 29,
+    "constellation": "蟹座",
+    "blood_type": "A型",
+    "height_cm": 149,
+    "hobby": "天体観測",
+    "special_skill": "星占い",
+    "likes": "満天の星空、さくらんぼ",
+    "dislikes": "高層ビルの明かり",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "昼神温泉"
+    ],
+    "coordinates": [
+      "35.4584, 137.7117"
+    ],
+    "release_date": "2018-01-02"
+  },
+  {
+    "source_id": "80",
+    "name_reading": "ゆだなかしぶ ほなみ",
+    "name_ja": "湯田中渋穂波",
+    "name_en": "HONAMI YUDANAKASHIBU",
+    "prefecture": "長野県",
+    "illustrator": "藤ちょこ",
+    "voice_actor": "大森日雅",
+    "color_code": "#996699",
+    "school_year": "高等部三年",
+    "club": "帰宅部",
+    "birthday_month": 9,
+    "birthday_day": 9,
+    "constellation": "乙女座",
+    "blood_type": "A型",
+    "height_cm": 163,
+    "hobby": "家事、ほかの温泉むすめの化粧",
+    "special_skill": "おもてなし",
+    "likes": "蕎麦鍋、ヤマアジサイの甘茶",
+    "dislikes": "せわしないこと",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "湯田中温泉",
+      "渋温泉"
+    ],
+    "coordinates": [
+      "36.7399, 138.4202",
+      "36.7337, 138.4334"
+    ],
+    "release_date": "2018-01-30"
+  },
+  {
+    "source_id": "117",
+    "name_reading": "かみすわ しずね",
+    "name_ja": "上諏訪雫音",
+    "name_en": "SHIZUNE KAMISUWA",
+    "prefecture": "長野県",
+    "illustrator": "ぐれーともす",
+    "voice_actor": "諏訪ななか",
+    "color_code": "#bcd2f4",
+    "school_year": "高等部一年",
+    "club": "釣り部",
+    "birthday_month": 8,
+    "birthday_day": 15,
+    "constellation": "獅子座",
+    "blood_type": "A型",
+    "height_cm": 135,
+    "hobby": "花火、御柱を見上げること、ジョギング",
+    "special_skill": "ワカサギ釣り、味噌作り",
+    "likes": "花火、千人風呂、味噌料理",
+    "dislikes": "時間にルーズな人、身長をからかわれること",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "上諏訪温泉"
+    ],
+    "coordinates": [
+      "36.0537, 138.1119"
+    ],
+    "release_date": "2019-05-07"
+  },
+  {
+    "source_id": "118",
+    "name_reading": "しもすわ　わたね",
+    "name_ja": "下諏訪綿音",
+    "name_en": "WATANE SHIMOSUWA",
+    "prefecture": "長野県",
+    "illustrator": "ぐれーともす",
+    "voice_actor": "菅野真衣",
+    "color_code": "#ffd7d2",
+    "school_year": "高等部一年",
+    "club": "工学部",
+    "birthday_month": 8,
+    "birthday_day": 15,
+    "constellation": "獅子座",
+    "blood_type": "A型",
+    "height_cm": 135,
+    "hobby": "時計やオルゴールなどの細かなモノ作り、ジョギング",
+    "special_skill": "ワカサギ釣り、機械の修理",
+    "likes": "機械仕掛けのもの、万治の石仏の顔",
+    "dislikes": "時間にうるさい人",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "下諏訪温泉"
+    ],
+    "coordinates": [
+      "36.0746, 138.0863"
+    ],
+    "release_date": "2019-05-07"
+  },
+  {
+    "source_id": "130",
+    "name_reading": "べっしょ あいせ",
+    "name_ja": "別所愛染",
+    "name_en": "AISE BESSHO",
+    "prefecture": "長野県",
+    "illustrator": "がわこ",
+    "voice_actor": "立石 凛",
+    "color_code": "#e14e47",
+    "school_year": "高等部二年生",
+    "club": "ワンダーフォーゲル部部長（当主）",
+    "birthday_month": 6,
+    "birthday_day": 5,
+    "constellation": "ふたご座",
+    "blood_type": "AB型",
+    "height_cm": 157,
+    "hobby": "古民家カフェ巡り、別所線に乗ること",
+    "special_skill": "キャンドル作り、バレエ、策略や計略",
+    "likes": "雨の日、コーヒー、馬肉うどん、おはぎ",
+    "dislikes": "人に隙を見せること",
+    "unit_lore": "VUCCA",
+    "unit_names": [
+      "VUCCA"
+    ],
+    "onsen_names": [
+      "別所温泉"
+    ],
+    "coordinates": [
+      "36.3505, 138.1560"
+    ],
+    "release_date": "2025-02-14"
+  },
+  {
+    "source_id": "132",
+    "name_reading": "かけゆ ばんび",
+    "name_ja": "鹿教湯万美",
+    "name_en": "BANBI KAKEYU",
+    "prefecture": "長野県",
+    "illustrator": "maru moru",
+    "voice_actor": "瀬戸桃子",
+    "color_code": "#89705f",
+    "school_year": "高等部二年生",
+    "club": "ワンダーフォーゲル部",
+    "birthday_month": 2,
+    "birthday_day": 11,
+    "constellation": "水瓶座",
+    "blood_type": "B型",
+    "height_cm": 168,
+    "hobby": "トレイルラン、丸子太鼓、遊びリサーチ",
+    "special_skill": "リハビリ支援、箸での小豆移し",
+    "likes": "ワイン、遊び全般、説明や解説",
+    "dislikes": "犬、香りの強いもの",
+    "unit_lore": "VUCCA",
+    "unit_names": [
+      "VUCCA"
+    ],
+    "onsen_names": [
+      "鹿教湯温泉"
+    ],
+    "coordinates": [
+      "36.3039, 138.1410"
+    ],
+    "release_date": "2025-03-15"
+  },
+  {
+    "source_id": "136",
+    "name_reading": "とぐらかみやまだ あづき",
+    "name_ja": "戸倉上山田杏月",
+    "name_en": "AZUKI TOGURAKAMIYAMADA",
+    "prefecture": "長野県",
+    "illustrator": "カカオ・ランタン",
+    "voice_actor": "遠藤璃菜",
+    "color_code": "#d07c59",
+    "school_year": "高等部一年生",
+    "club": "合唱部",
+    "birthday_month": 3,
+    "birthday_day": 5,
+    "constellation": "魚座",
+    "blood_type": "B型",
+    "height_cm": 153,
+    "hobby": "小物集め、射的、まち歩き",
+    "special_skill": "カラオケ（特に昭和のデュエット曲）、マレットゴルフ",
+    "likes": "あんずスイーツ、恋バナ、花火",
+    "dislikes": "朝（早起き）、おばあちゃんがひどい目に遭う映画",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "戸倉温泉",
+      "上山田温泉"
+    ],
+    "coordinates": [
+      "36.4843, 138.1436",
+      "36.4810, 138.1432"
+    ],
+    "release_date": "2026-03-17"
+  },
+  {
+    "source_id": "9",
+    "name_reading": "げろ みつき",
+    "name_ja": "下呂美月",
+    "name_en": "MITSUKI GERO",
+    "prefecture": "岐阜県",
+    "illustrator": "桜木蓮",
+    "voice_actor": "佐伯伊織",
+    "color_code": "#7ab9ff",
+    "school_year": "高等部一年",
+    "club": "－",
+    "birthday_month": 3,
+    "birthday_day": 3,
+    "constellation": "魚座",
+    "blood_type": "A型",
+    "height_cm": 159,
+    "hobby": "エゴサーチ、アニメ観賞、漫画を描くこと",
+    "special_skill": "タイピング（早すぎて見えない）",
+    "likes": "栃の実せんべい、さるぼぼグッズ",
+    "dislikes": "キラキラしたリア充",
+    "unit_lore": "SPRiNGS",
+    "unit_names": [
+      "SPRiNGS"
+    ],
+    "onsen_names": [
+      "下呂温泉"
+    ],
+    "coordinates": [
+      "35.8089, 137.2436"
+    ],
+    "release_date": "2016-11-18"
+  },
+  {
+    "source_id": "37",
+    "name_reading": "たかやま たくみ",
+    "name_ja": "高山匠美",
+    "name_en": "TAKUMI TAKAYAMA",
+    "prefecture": "岐阜県",
+    "illustrator": "らぐほのえりか",
+    "voice_actor": "花守ゆみり",
+    "color_code": "#ff9646",
+    "school_year": "高等部一年",
+    "club": "ワンダーフォーゲル部",
+    "birthday_month": 5,
+    "birthday_day": 4,
+    "constellation": "牡牛座",
+    "blood_type": "O型",
+    "height_cm": 156,
+    "hobby": "木工細工（一位一刀彫）、登山、組紐づくり",
+    "special_skill": "彫刻刀捌き、他人のいいところ探し",
+    "likes": "飛騨牛、岐阜県の観光地全部",
+    "dislikes": "狭い場所（閉所恐怖症）",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "飛騨高山温泉"
+    ],
+    "coordinates": [
+      "36.1399, 137.2586"
+    ],
+    "release_date": "2017-08-29"
+  },
+  {
+    "source_id": "77",
+    "name_reading": "ながらがわ　かがり",
+    "name_ja": "長良川かがり",
+    "name_en": "KAGARI NAGARAGAWA",
+    "prefecture": "岐阜県",
+    "illustrator": "阿部かなり",
+    "voice_actor": "三谷綾子",
+    "color_code": "#d87c77",
+    "school_year": "中等部一年",
+    "club": "帰宅部",
+    "birthday_month": 5,
+    "birthday_day": 11,
+    "constellation": "牡牛座",
+    "blood_type": "O型",
+    "height_cm": 153,
+    "hobby": "鳥と話すこと",
+    "special_skill": "鵜飼",
+    "likes": "鮎",
+    "dislikes": "水噴射",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "長良川温泉"
+    ],
+    "coordinates": [
+      "35.4414, 136.7831"
+    ],
+    "release_date": "2018-01-19"
+  },
+  {
+    "source_id": "89",
+    "name_reading": "おくひだ いすず",
+    "name_ja": "奥飛騨五十鈴",
+    "name_en": "ISUZU OKUHIDA",
+    "prefecture": "岐阜県",
+    "illustrator": "伍長",
+    "voice_actor": "鶴見ゆき",
+    "color_code": "#98bccc",
+    "school_year": "高等部三年",
+    "club": "帰宅部",
+    "birthday_month": 6,
+    "birthday_day": 11,
+    "constellation": "双子座",
+    "blood_type": "O型",
+    "height_cm": 174,
+    "hobby": "カメラ",
+    "special_skill": "ポージング",
+    "likes": "飛騨牛、山椒",
+    "dislikes": "小さいこと（器、気が小さい）",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "奥飛騨温泉郷"
+    ],
+    "coordinates": [
+      "36.2488, 137.5166"
+    ],
+    "release_date": "2018-03-02"
+  },
+  {
+    "source_id": "93",
+    "name_reading": "ひらゆ　みつば",
+    "name_ja": "平湯みつば",
+    "name_en": "MITSUBA HIRAYU",
+    "prefecture": "岐阜県",
+    "illustrator": "りいちゅ",
+    "voice_actor": "堀場美希",
+    "color_code": "#ab7bcf",
+    "school_year": "高等部三年",
+    "club": "アニメーション研究会",
+    "birthday_month": 11,
+    "birthday_day": 19,
+    "constellation": "蠍座",
+    "blood_type": "A型",
+    "height_cm": 164,
+    "hobby": "バスめぐり",
+    "special_skill": "早口言葉",
+    "likes": "チーズオムカレー、クレソン",
+    "dislikes": "がさつな奴",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "平湯温泉"
+    ],
+    "coordinates": [
+      "36.1909, 137.5523"
+    ],
+    "release_date": "2018-03-16"
+  },
+  {
+    "source_id": "129",
+    "name_reading": "ふくじ さんご",
+    "name_ja": "福地珊瑚",
+    "name_en": "SANGO FUKUJI",
+    "prefecture": "岐阜県",
+    "illustrator": "ちょん＊",
+    "voice_actor": "反田葉月",
+    "color_code": "#d5dde8",
+    "school_year": "高等部一年生",
+    "club": "化石調査同好会",
+    "birthday_month": 9,
+    "birthday_day": 22,
+    "constellation": "乙女座",
+    "blood_type": "AB型",
+    "height_cm": 140,
+    "hobby": "化石探し、登山",
+    "special_skill": "へんべとり、囲炉裏料理",
+    "likes": "化石、五平餅、自然の中の静寂",
+    "dislikes": "蛇、おめかし",
+    "unit_lore": "VUCCA",
+    "unit_names": [
+      "VUCCA"
+    ],
+    "onsen_names": [
+      "福地温泉"
+    ],
+    "coordinates": [
+      "36.2247, 137.5314"
+    ],
+    "release_date": "2024-02-01"
+  },
+  {
+    "source_id": "15",
+    "name_reading": "あたみ ういか",
+    "name_ja": "熱海初夏",
+    "name_en": "UIKA ATAMI",
+    "prefecture": "静岡県",
+    "illustrator": "しらび",
+    "voice_actor": "本渡 楓",
+    "color_code": "#009600",
+    "school_year": "高等部二年",
+    "club": "奇術研究部",
+    "birthday_month": 7,
+    "birthday_day": 24,
+    "constellation": "獅子座",
+    "blood_type": "O型",
+    "height_cm": 156,
+    "hobby": "半身浴をしながらの長電話",
+    "special_skill": "手品やマジックなどの宴会芸",
+    "likes": "洋菓子、花火",
+    "dislikes": "重い空気",
+    "unit_lore": "LUSH STAR☆",
+    "unit_names": [
+      "LUSH STAR☆"
+    ],
+    "onsen_names": [
+      "熱海温泉"
+    ],
+    "coordinates": [
+      "35.1033, 139.0790"
+    ],
+    "release_date": "2017-06-09"
+  },
+  {
+    "source_id": "29",
+    "name_reading": "いとう つばき",
+    "name_ja": "伊東椿月",
+    "name_en": "TSUBAKI ITO",
+    "prefecture": "静岡県",
+    "illustrator": "パセリ",
+    "voice_actor": "鈴木絵理",
+    "color_code": "#66d9ff",
+    "school_year": "高等部一年",
+    "club": "帰宅部",
+    "birthday_month": 8,
+    "birthday_day": 25,
+    "constellation": "乙女座",
+    "blood_type": "O型",
+    "height_cm": 156,
+    "hobby": "ホエールウォッチング",
+    "special_skill": "小動物になつかれる",
+    "likes": "みかん味のお菓子",
+    "dislikes": "早起き、寝起き",
+    "unit_lore": "petit corolla",
+    "unit_names": [
+      "petit corolla"
+    ],
+    "onsen_names": [
+      "伊東温泉"
+    ],
+    "coordinates": [
+      "34.9746, 139.0929"
+    ],
+    "release_date": "2017-06-16"
+  },
+  {
+    "source_id": "74",
+    "name_reading": "しゅぜんじ　とうこ",
+    "name_ja": "修善寺透子",
+    "name_en": "TOKO SHUZENJI",
+    "prefecture": "静岡県",
+    "illustrator": "なのたろ",
+    "voice_actor": "山口 愛",
+    "color_code": "#ffd551",
+    "school_year": "高等部一年",
+    "club": "文芸部",
+    "birthday_month": 1,
+    "birthday_day": 17,
+    "constellation": "山羊座",
+    "blood_type": "A型",
+    "height_cm": 151,
+    "hobby": "成功のイメトレ、竹林散歩",
+    "special_skill": "杖術",
+    "likes": "『金色夜叉』",
+    "dislikes": "写真撮影、ビジネス書",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "修善寺温泉"
+    ],
+    "coordinates": [
+      "34.9726, 138.9331"
+    ],
+    "release_date": "2018-01-09"
+  },
+  {
+    "source_id": "106",
+    "name_reading": "しもだ りか",
+    "name_ja": "下田莉華",
+    "name_en": "RIKA SHIMODA",
+    "prefecture": "静岡県",
+    "illustrator": "シロガネヒナ",
+    "voice_actor": "南 早紀",
+    "color_code": "#c8eded",
+    "school_year": "中等部一年",
+    "club": "映画研究会",
+    "birthday_month": 6,
+    "birthday_day": 8,
+    "constellation": "双子座",
+    "blood_type": "A型",
+    "height_cm": 147,
+    "hobby": "大河ドラマ視聴、散歩",
+    "special_skill": "歴史のテスト、交渉事",
+    "likes": "ジャスミンの花、イベントごと",
+    "dislikes": "閉鎖的な考え方",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "下田温泉"
+    ],
+    "coordinates": [
+      "34.6776, 138.9452"
+    ],
+    "release_date": "2018-06-26"
+  },
+  {
+    "source_id": "109",
+    "name_reading": "とい まゆ",
+    "name_ja": "土肥間由",
+    "name_en": "MAYU TOI",
+    "prefecture": "静岡県",
+    "illustrator": "安曇アキタケ",
+    "voice_actor": "尾崎由香",
+    "color_code": "#f7b500",
+    "school_year": "高等部一年",
+    "club": "帰宅部",
+    "birthday_month": 6,
+    "birthday_day": 11,
+    "constellation": "双子座",
+    "blood_type": "A型",
+    "height_cm": 162,
+    "hobby": "山登り、恋愛小説を読む",
+    "special_skill": "暗算(特にお金の計算)",
+    "likes": "お金、効率、魚料理",
+    "dislikes": "無駄な労力",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "土肥温泉"
+    ],
+    "coordinates": [
+      "34.9108, 138.7914"
+    ],
+    "release_date": "2018-07-06"
+  },
+  {
+    "source_id": "114",
+    "name_reading": "かんざんじ もこ",
+    "name_ja": "舘山寺萌湖",
+    "name_en": "MOKO KANZANJI",
+    "prefecture": "静岡県",
+    "illustrator": "うかみ",
+    "voice_actor": "豊田萌絵",
+    "color_code": "#5ccbff",
+    "school_year": "高等部一年",
+    "club": "工学部",
+    "birthday_month": 7,
+    "birthday_day": 22,
+    "constellation": "蟹座",
+    "blood_type": "B型",
+    "height_cm": 140,
+    "hobby": "パルパルすること",
+    "special_skill": "発明、ものづくり",
+    "likes": "うなぎ、浜松餃子",
+    "dislikes": "高いところにあるもの",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "舘山寺温泉"
+    ],
+    "coordinates": [
+      "34.7616, 137.6160"
+    ],
+    "release_date": "2018-12-07"
+  },
+  {
+    "source_id": "131",
+    "name_reading": "いなとり ひなめ",
+    "name_ja": "稲取ひなめ",
+    "name_en": "HINAME INATORI",
+    "prefecture": "静岡県",
+    "illustrator": "Noyu",
+    "voice_actor": "鈴木杏奈",
+    "color_code": "#e45652",
+    "school_year": "高等部一年生",
+    "club": "手芸部",
+    "birthday_month": 1,
+    "birthday_day": 20,
+    "constellation": "水瓶座",
+    "blood_type": "B型",
+    "height_cm": 152,
+    "hobby": "つるし飾り作り、ハイキング",
+    "special_skill": "カーネーションの栽培",
+    "likes": "おまつりごと、つるし飾り作り、稲取キンメ、稲取さんが",
+    "dislikes": "プレゼント選び（自覚なし）",
+    "unit_lore": "VUCCA",
+    "unit_names": [
+      "VUCCA"
+    ],
+    "onsen_names": [
+      "稲取温泉"
+    ],
+    "coordinates": [
+      "34.7669, 139.0388"
+    ],
+    "release_date": "2025-02-21"
+  },
+  {
+    "source_id": "137",
+    "name_reading": "あたがわ ともり",
+    "name_ja": "熱川 灯",
+    "name_en": "TOMORI ATAGAWA",
+    "prefecture": "静岡県",
+    "illustrator": "イコモチ",
+    "voice_actor": "岡田夢以",
+    "color_code": "#186235",
+    "school_year": "中等部一年生",
+    "club": "園芸部",
+    "birthday_month": 7,
+    "birthday_day": 5,
+    "constellation": "蟹座",
+    "blood_type": "Ａ型",
+    "height_cm": 149,
+    "hobby": "温泉利用の可能性を模索すること、海水浴、南国植物の水やり",
+    "special_skill": "温泉卵づくり、温泉櫓の管理、坂歩き",
+    "likes": "バナナワニ園のワニたち、パフェ",
+    "dislikes": "褒め殺し、寒いところ",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "熱川温泉"
+    ],
+    "coordinates": [
+      "34.8174, 139.0707"
+    ],
+    "release_date": "2026-07-16"
+  },
+  {
+    "source_id": "100",
+    "name_reading": "みなみちた　まゆの",
+    "name_ja": "南知多まゆの",
+    "name_en": "MAYUNO MINAMICHITA",
+    "prefecture": "愛知県",
+    "illustrator": "ReDrop",
+    "voice_actor": "松井恵理子",
+    "color_code": "#dbff9d",
+    "school_year": "高等部一年",
+    "club": "帰宅部",
+    "birthday_month": 8,
+    "birthday_day": 7,
+    "constellation": "獅子座",
+    "blood_type": "B型",
+    "height_cm": 152,
+    "hobby": "海でのBBQ、シュノーケリング、ダイビング",
+    "special_skill": "ビーチバレー、水上バイク",
+    "likes": "ふぐ刺し、しらす丼、レジャー全般",
+    "dislikes": "ゆとり扱い",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "南知多温泉郷"
+    ],
+    "coordinates": [
+      "34.7452, 136.8757"
+    ],
+    "release_date": "2018-04-10"
+  },
+  {
+    "source_id": "134",
+    "name_reading": "がまごおり うた",
+    "name_ja": "蒲郡海詩",
+    "name_en": "UTA GAMAGORI",
+    "prefecture": "愛知県",
+    "illustrator": "色塩",
+    "voice_actor": "林 鼓子",
+    "color_code": "#376dcd",
+    "school_year": "高等部一年生",
+    "club": "文芸部",
+    "birthday_month": 11,
+    "birthday_day": 3,
+    "constellation": "蠍座",
+    "blood_type": "O型",
+    "height_cm": 151,
+    "hobby": "短歌を詠むこと、竹島さんぽ",
+    "special_skill": "潮干狩り、みかん狩り、人の話を聞くこと",
+    "likes": "みかん、えびせん、藤原俊成",
+    "dislikes": "青虫",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "蒲郡温泉郷"
+    ],
+    "coordinates": [
+      "34.8218, 137.2294"
+    ],
+    "release_date": "2025-07-06"
+  },
+  {
+    "source_id": "53",
+    "name_reading": "さかきばら いと",
+    "name_ja": "榊原伊都",
+    "name_en": "ITO SAKAKIBARA",
+    "prefecture": "三重県",
+    "illustrator": "村上ゆいち",
+    "voice_actor": "香里有佐",
+    "color_code": "#463c47",
+    "school_year": "高等部三年",
+    "club": "陸上部",
+    "birthday_month": 7,
+    "birthday_day": 9,
+    "constellation": "蟹座",
+    "blood_type": "A型",
+    "height_cm": 168,
+    "hobby": "お伊勢参り、ネイルアート",
+    "special_skill": "生け花、フルマラソン",
+    "likes": "鰻、苺大福、古代米",
+    "dislikes": "歴史を軽んじること",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "榊原温泉"
+    ],
+    "coordinates": [
+      "34.7057, 136.3739"
+    ],
+    "release_date": "2017-10-27"
+  },
+  {
+    "source_id": "58",
+    "name_reading": "しま まりや",
+    "name_ja": "志摩茉莉也",
+    "name_en": "MARIYA SHIMA",
+    "prefecture": "三重県",
+    "illustrator": "ねく",
+    "voice_actor": "平野有紗",
+    "color_code": "#cc6e87",
+    "school_year": "高等部一年",
+    "club": "帰宅部",
+    "birthday_month": 2,
+    "birthday_day": 22,
+    "constellation": "魚座",
+    "blood_type": "AB型",
+    "height_cm": 145,
+    "hobby": "編み物、寒中水泳",
+    "special_skill": "スマホの文字入力（超速い）",
+    "likes": "伊勢エビ、冬（季節）",
+    "dislikes": "新幹線、夏（季節）",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "志摩温泉"
+    ],
+    "coordinates": [
+      "34.3293, 136.8259"
+    ],
+    "release_date": "2017-11-14"
+  },
+  {
+    "source_id": "91",
+    "name_reading": "とば あやみ",
+    "name_ja": "鳥羽亜矢海",
+    "name_en": "AYAMI TOBA",
+    "prefecture": "三重県",
+    "illustrator": "牛木義隆",
+    "voice_actor": "会沢紗弥",
+    "color_code": "#566d8d",
+    "school_year": "中等部二年",
+    "club": "水泳部",
+    "birthday_month": 1,
+    "birthday_day": 4,
+    "constellation": "山羊座",
+    "blood_type": "O型",
+    "height_cm": 153,
+    "hobby": "ダイビング",
+    "special_skill": "イルカの群れを見つける",
+    "likes": "伊勢海老、あわび",
+    "dislikes": "おおしけ",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "鳥羽温泉郷"
+    ],
+    "coordinates": [
+      "34.4856, 136.8448"
+    ],
+    "release_date": "2018-03-09"
+  },
+  {
+    "source_id": "34",
+    "name_reading": "おごと ねね",
+    "name_ja": "おごと寧々",
+    "name_en": "NENE OGOTO",
+    "prefecture": "滋賀県",
+    "illustrator": "うなさか",
+    "voice_actor": "野中ここな",
+    "color_code": "#6987dc",
+    "school_year": "高等部一年",
+    "club": "茶道部",
+    "birthday_month": 8,
+    "birthday_day": 2,
+    "constellation": "獅子座",
+    "blood_type": "A型",
+    "height_cm": 160,
+    "hobby": "盆栽、琵琶湖クルージング、読書",
+    "special_skill": "お琴、百人一首",
+    "likes": "近江牛、鮒寿司、しじみ",
+    "dislikes": "球技、ビール",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "おごと温泉"
+    ],
+    "coordinates": [
+      "35.0905, 135.8968"
+    ],
+    "release_date": "2017-08-18"
+  },
+  {
+    "source_id": "46",
+    "name_reading": "あらしやま しぐれ",
+    "name_ja": "嵐山紫雨",
+    "name_en": "SHIGURE ARASHIYAMA",
+    "prefecture": "京都府",
+    "illustrator": "つかこ",
+    "voice_actor": "上田 瞳",
+    "color_code": "#c87cb6",
+    "school_year": "高等部三年",
+    "club": "茶道部",
+    "birthday_month": 3,
+    "birthday_day": 1,
+    "constellation": "魚座",
+    "blood_type": "AB型",
+    "height_cm": 160,
+    "hobby": "神社仏閣巡り、京都自慢",
+    "special_skill": "百人一首",
+    "likes": "八つ橋、豆腐コロッケ",
+    "dislikes": "マナーの悪い観光客",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "嵐山温泉"
+    ],
+    "coordinates": [
+      "35.0117, 135.6799"
+    ],
+    "release_date": "2017-09-29"
+  },
+  {
+    "source_id": "78",
+    "name_reading": "いぬなきやま みこと",
+    "name_ja": "犬鳴山 命",
+    "name_en": "MIKOTO INUNAKIYAMA",
+    "prefecture": "大阪府",
+    "illustrator": "草田草太",
+    "voice_actor": "中島 唯",
+    "color_code": "#e0d1f2",
+    "school_year": "中等部二年",
+    "club": "帰宅部",
+    "birthday_month": 4,
+    "birthday_day": 8,
+    "constellation": "牡羊座",
+    "blood_type": "AB型",
+    "height_cm": 153,
+    "hobby": "ハイキング、修験道の修行",
+    "special_skill": "犬のしつけ、金魚すくい",
+    "likes": "犬、滝めぐり、犬鳴ポーク",
+    "dislikes": "にぎやかなところ、褒められること",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "犬鳴山温泉"
+    ],
+    "coordinates": [
+      "34.3417, 135.3747"
+    ],
+    "release_date": "2018-01-23"
+  },
+  {
+    "source_id": "6",
+    "name_reading": "ありま りんか",
+    "name_ja": "有馬輪花",
+    "name_en": "RINKA ARIMA",
+    "prefecture": "兵庫県",
+    "illustrator": "Mika Pikazo",
+    "voice_actor": "本宮佳奈",
+    "color_code": "#f5a491",
+    "school_year": "高等部三年",
+    "club": "－",
+    "birthday_month": 2,
+    "birthday_day": 17,
+    "constellation": "水瓶座",
+    "blood_type": "AB型",
+    "height_cm": 155,
+    "hobby": "ウィンドウショッピング、妹",
+    "special_skill": "ヘアメイク、ネイルアート",
+    "likes": "黒豆プリン、牛串、妹",
+    "dislikes": "お化け、家事全般",
+    "unit_lore": "SPRiNGS",
+    "unit_names": [
+      "SPRiNGS"
+    ],
+    "onsen_names": [
+      "有馬温泉"
+    ],
+    "coordinates": [
+      "34.7978, 135.2476"
+    ],
+    "release_date": "2016-12-16"
+  },
+  {
+    "source_id": "10",
+    "name_reading": "ありま ふうか",
+    "name_ja": "有馬楓花",
+    "name_en": "FUUKA ARIMA",
+    "prefecture": "兵庫県",
+    "illustrator": "さくら小春（QP:flapper）",
+    "voice_actor": "桑原由気",
+    "color_code": "#e4a9bb",
+    "school_year": "高等部一年",
+    "club": "－",
+    "birthday_month": 2,
+    "birthday_day": 17,
+    "constellation": "水瓶座",
+    "blood_type": "B型",
+    "height_cm": 137,
+    "hobby": "UMAのハンティング",
+    "special_skill": "サイダーを使った創作料理",
+    "likes": "サイダー、炭酸煎餅、姉",
+    "dislikes": "激しい運動",
+    "unit_lore": "SPRiNGS",
+    "unit_names": [
+      "SPRiNGS"
+    ],
+    "onsen_names": [
+      "有馬温泉"
+    ],
+    "coordinates": [
+      "34.7978, 135.2476"
+    ],
+    "release_date": "2017-01-13"
+  },
+  {
+    "source_id": "30",
+    "name_reading": "きのさき ありさ",
+    "name_ja": "城崎亜莉咲",
+    "name_en": "ARISA KINOSAKI",
+    "prefecture": "兵庫県",
+    "illustrator": "えれっと",
+    "voice_actor": "山下七海",
+    "color_code": "#e6f497",
+    "school_year": "高等部二年",
+    "club": "帰宅部",
+    "birthday_month": 7,
+    "birthday_day": 20,
+    "constellation": "蟹座",
+    "blood_type": "B型",
+    "height_cm": 152,
+    "hobby": "浴衣集め、外湯めぐり",
+    "special_skill": "着付け",
+    "likes": "松葉ガニ",
+    "dislikes": "ヤモリ",
+    "unit_lore": "petit corolla",
+    "unit_names": [
+      "petit corolla"
+    ],
+    "onsen_names": [
+      "城崎温泉"
+    ],
+    "coordinates": [
+      "35.6243, 134.8125"
+    ],
+    "release_date": "2017-07-14"
+  },
+  {
+    "source_id": "112",
+    "name_reading": "ゆむら ちよ",
+    "name_ja": "湯村千代",
+    "name_en": "CHIYO YUMURA",
+    "prefecture": "兵庫県",
+    "illustrator": "jimmy",
+    "voice_actor": "高木美佑",
+    "color_code": "#e25b54",
+    "school_year": "高等部一年",
+    "club": "お笑い同好会",
+    "birthday_month": 7,
+    "birthday_day": 15,
+    "constellation": "蟹座",
+    "blood_type": "O型",
+    "height_cm": 155,
+    "hobby": "誰かと盛り上がること",
+    "special_skill": "マシンガントーク",
+    "likes": "人前でのパフォーマンス、荒湯たまご、荒湯生キャラメル",
+    "dislikes": "スベること",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "湯村温泉"
+    ],
+    "coordinates": [
+      "35.5553, 134.4890"
+    ],
+    "release_date": "2018-09-14"
+  },
+  {
+    "source_id": "67",
+    "name_reading": "とつかわ あすか",
+    "name_ja": "十津川飛香",
+    "name_en": "ASUKA TOTSUKAWA",
+    "prefecture": "奈良県",
+    "illustrator": "れい亜",
+    "voice_actor": "影山 灯",
+    "color_code": "#ffccff",
+    "school_year": "中等部二年",
+    "club": "合唱部",
+    "birthday_month": 6,
+    "birthday_day": 28,
+    "constellation": "蟹座",
+    "blood_type": "O型",
+    "height_cm": 145,
+    "hobby": "ドライブ、「日本一」めぐり",
+    "special_skill": "十津川大踊、カタカナ語を使ったプレゼン（自称）",
+    "likes": "源泉かけ流し、あまご甘露煮、さだまさしの歌",
+    "dislikes": "デジタルなもの、電車に乗ること",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "十津川温泉"
+    ],
+    "coordinates": [
+      "33.9406, 135.7684"
+    ],
+    "release_date": "2017-12-15"
+  },
+  {
+    "source_id": "85",
+    "name_reading": "どろがわ れん",
+    "name_ja": "洞川 蓮",
+    "name_en": "REN DOROGAWA",
+    "prefecture": "奈良県",
+    "illustrator": "こたつ（小龍）",
+    "voice_actor": "久保ユリカ",
+    "color_code": "#755d77",
+    "school_year": "高等部二年",
+    "club": "演劇部",
+    "birthday_month": 6,
+    "birthday_day": 7,
+    "constellation": "双子座",
+    "blood_type": "A型",
+    "height_cm": 173,
+    "hobby": "登山",
+    "special_skill": "利き水(どこの水かわかる)",
+    "likes": "女の子・水",
+    "dislikes": "男性",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "洞川温泉"
+    ],
+    "coordinates": [
+      "34.2662, 135.8773"
+    ],
+    "release_date": "2018-02-16"
+  },
+  {
+    "source_id": "19",
+    "name_reading": "しらはま ほなみ",
+    "name_ja": "白浜帆南美",
+    "name_en": "HONAMI SHIRAHAMA",
+    "prefecture": "和歌山県",
+    "illustrator": "米白粕",
+    "voice_actor": "谷口夢奈",
+    "color_code": "#afeeee",
+    "school_year": "高等部一年",
+    "club": "奇術研究部",
+    "birthday_month": 7,
+    "birthday_day": 18,
+    "constellation": "蟹座",
+    "blood_type": "B型",
+    "height_cm": 151,
+    "hobby": "マリンスポーツ、夕焼けの海を見る",
+    "special_skill": "水泳、ダイビング",
+    "likes": "梅干し、パンダグッズ",
+    "dislikes": "じっとしていること",
+    "unit_lore": "LUSH STAR☆",
+    "unit_names": [
+      "LUSH STAR☆"
+    ],
+    "onsen_names": [
+      "白浜温泉"
+    ],
+    "coordinates": [
+      "33.6796, 135.3456"
+    ],
+    "release_date": "2017-06-23"
+  },
+  {
+    "source_id": "47",
+    "name_reading": "りゅうじんせい",
+    "name_ja": "龍神 晴",
+    "name_en": "SEI RYUJIN",
+    "prefecture": "和歌山県",
+    "illustrator": "餡こたく",
+    "voice_actor": "中島由貴",
+    "color_code": "#efefef",
+    "school_year": "中等部一年",
+    "club": "占い同好会",
+    "birthday_month": 5,
+    "birthday_day": 2,
+    "constellation": "牡牛座",
+    "blood_type": "A型",
+    "height_cm": 145,
+    "hobby": "椎茸の栽培",
+    "special_skill": "祈祷",
+    "likes": "狐のように化かすこと",
+    "dislikes": "怒られること",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "龍神温泉"
+    ],
+    "coordinates": [
+      "33.9566, 135.5624"
+    ],
+    "release_date": "2017-10-06"
+  },
+  {
+    "source_id": "49",
+    "name_reading": "なんきかつうら きき",
+    "name_ja": "南紀勝浦樹紀",
+    "name_en": "KIKI NANKIKATSUURA",
+    "prefecture": "和歌山県",
+    "illustrator": "茶みらい",
+    "voice_actor": "吉岡麻耶",
+    "color_code": "#00ccbc",
+    "school_year": "高等部二年",
+    "club": "茶道部",
+    "birthday_month": 7,
+    "birthday_day": 7,
+    "constellation": "蟹座",
+    "blood_type": "A型",
+    "height_cm": 168,
+    "hobby": "熊野古道歩き、「〜道」の修得",
+    "special_skill": "マグロの解体",
+    "likes": "マグロ料理、パワースポット",
+    "dislikes": "下心、都会",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "南紀勝浦温泉"
+    ],
+    "coordinates": [
+      "33.6304, 135.9439"
+    ],
+    "release_date": "2017-10-13"
+  },
+  {
+    "source_id": "54",
+    "name_reading": "かいけ なぎさ",
+    "name_ja": "皆生なぎさ",
+    "name_en": "NAGISA KAIKE",
+    "prefecture": "鳥取県",
+    "illustrator": "ななかぐら",
+    "voice_actor": "柊 優花",
+    "color_code": "#bbdbf3",
+    "school_year": "中等部二年",
+    "club": "帰宅部",
+    "birthday_month": 8,
+    "birthday_day": 20,
+    "constellation": "獅子座",
+    "blood_type": "AB型",
+    "height_cm": 148,
+    "hobby": "トライアスロン、安い服の着こなし",
+    "special_skill": "持久力、気配を消すこと",
+    "likes": "松葉ガニ、一人でやるスポーツ、牛骨ラーメン",
+    "dislikes": "見るだけのスポーツ",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "皆生温泉"
+    ],
+    "coordinates": [
+      "35.4565, 133.3620"
+    ],
+    "release_date": "2017-10-31"
+  },
+  {
+    "source_id": "98",
+    "name_reading": "みささ　かれん",
+    "name_ja": "三朝歌蓮",
+    "name_en": "KAREN MISASA",
+    "prefecture": "鳥取県",
+    "illustrator": "凪白みと",
+    "voice_actor": "山根 綺",
+    "color_code": "#f6bfbc",
+    "school_year": "高等部二年",
+    "club": "帰宅部",
+    "birthday_month": 11,
+    "birthday_day": 6,
+    "constellation": "蠍座",
+    "blood_type": "A型",
+    "height_cm": 157,
+    "hobby": "お酒を飲むこと、ウォーキング",
+    "special_skill": "バイオリン、湯治",
+    "likes": "松葉ガニ、二十世紀梨、お酒",
+    "dislikes": "人がたくさんいる所、球技",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "三朝温泉"
+    ],
+    "coordinates": [
+      "35.4103, 133.8928"
+    ],
+    "release_date": "2018-04-03"
+  },
+  {
+    "source_id": "124",
+    "name_reading": "はわいとうごう うきの",
+    "name_ja": "はわい東郷浮乃",
+    "name_en": "UKINO  HAWAITOGO",
+    "prefecture": "鳥取県",
+    "illustrator": "やだぽてと",
+    "voice_actor": "天希かのん",
+    "color_code": "#df7b91",
+    "school_year": "高等部三年",
+    "club": "キックボクシング部",
+    "birthday_month": 7,
+    "birthday_day": 4,
+    "constellation": "蟹座",
+    "blood_type": "AB型",
+    "height_cm": 155,
+    "hobby": "東郷湖ウォーキング、ドライブ、人間観察",
+    "special_skill": "推理、語学（トライリンガル）、ウクレレ",
+    "likes": "ロコモコ、二十世紀梨、牛骨ラーメン",
+    "dislikes": "自己管理、NOと言うこと",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "はわい温泉",
+      "東郷温泉"
+    ],
+    "coordinates": [
+      "35.4779, 133.8828",
+      "35.4694, 133.8976"
+    ],
+    "release_date": "2021-11-29"
+  },
+  {
+    "source_id": "12",
+    "name_reading": "たまつくり けい",
+    "name_ja": "玉造 彗",
+    "name_en": "KEI TAMATSUKURI",
+    "prefecture": "島根県",
+    "illustrator": "ニリツ",
+    "voice_actor": "田澤茉純",
+    "color_code": "#ff5a5a",
+    "school_year": "高等部三年",
+    "club": "日本舞踊部",
+    "birthday_month": 10,
+    "birthday_day": 10,
+    "constellation": "天秤座",
+    "blood_type": "A型",
+    "height_cm": 162,
+    "hobby": "天然石の採集",
+    "special_skill": "女子力を高めること全般",
+    "likes": "出雲そば",
+    "dislikes": "中身のないバラエティ番組",
+    "unit_lore": "AKATSUKI",
+    "unit_names": [
+      "AKATSUKI"
+    ],
+    "onsen_names": [
+      "玉造温泉"
+    ],
+    "coordinates": [
+      "35.4177, 133.0095"
+    ],
+    "release_date": "2017-04-14"
+  },
+  {
+    "source_id": "92",
+    "name_reading": "ゆのつ さま",
+    "name_ja": "温泉津佐間",
+    "name_en": "SAMA YUNOTSU",
+    "prefecture": "島根県",
+    "illustrator": "ふゆの春秋",
+    "voice_actor": "遠野ひかる",
+    "color_code": "#77baba",
+    "school_year": "不明",
+    "club": "－",
+    "birthday_month": 6,
+    "birthday_day": 28,
+    "constellation": "蟹座",
+    "blood_type": "O型",
+    "height_cm": 168,
+    "hobby": "寝ること",
+    "special_skill": "語り部として喋ること、サンドアート",
+    "likes": "睡眠、サザエの壺焼き、銀細工",
+    "dislikes": "激しい運動、早口な人",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "温泉津温泉"
+    ],
+    "coordinates": [
+      "35.0965, 132.3500"
+    ],
+    "release_date": "2018-03-13"
+  },
+  {
+    "source_id": "122",
+    "name_reading": "まつえしんじこ しじみ",
+    "name_ja": "松江しんじ湖しじみ",
+    "name_en": "SHIJIMI MATSUESHINJIKO",
+    "prefecture": "島根県",
+    "illustrator": "しぐれうい",
+    "voice_actor": "高野麻里佳",
+    "color_code": "#87cefa",
+    "school_year": "高等部一年",
+    "club": "帰宅部",
+    "birthday_month": 8,
+    "birthday_day": 3,
+    "constellation": "獅子座",
+    "blood_type": "B型",
+    "height_cm": 157,
+    "hobby": "夕日鑑賞、和菓子作り、城郭研究",
+    "special_skill": "しじみ料理（豊富なレシピを持つ）",
+    "likes": "しじみ料理、夕焼け、お茶会",
+    "dislikes": "放課後の居残り（夕日が見れないため）",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "松江しんじ湖温泉"
+    ],
+    "coordinates": [
+      "35.4675, 133.0464"
+    ],
+    "release_date": "2020-04-10"
+  },
+  {
+    "source_id": "38",
+    "name_reading": "ゆばら さわ",
+    "name_ja": "湯原砂和",
+    "name_en": "SAWA YUBARA",
+    "prefecture": "岡山県",
+    "illustrator": "桝石きのと",
+    "voice_actor": "佳村はるか",
+    "color_code": "#ffefef",
+    "school_year": "高等部三年",
+    "club": "帰宅部",
+    "birthday_month": 7,
+    "birthday_day": 12,
+    "constellation": "蟹座",
+    "blood_type": "O型",
+    "height_cm": 165,
+    "hobby": "人に教えること、医療知識を学ぶこと",
+    "special_skill": "砂遊び",
+    "likes": "露天風呂、砂湯、カステラ",
+    "dislikes": "不健康なこと",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "湯原温泉"
+    ],
+    "coordinates": [
+      "35.2011, 133.7324"
+    ],
+    "release_date": "2017-09-01"
+  },
+  {
+    "source_id": "41",
+    "name_reading": "ゆのごう みさ",
+    "name_ja": "湯郷美彩",
+    "name_en": "MISA YUNOGO",
+    "prefecture": "岡山県",
+    "illustrator": "八城惺架",
+    "voice_actor": "岡咲美保",
+    "color_code": "#1a96ff",
+    "school_year": "高等部二年",
+    "club": "サッカー部",
+    "birthday_month": 7,
+    "birthday_day": 17,
+    "constellation": "蟹座",
+    "blood_type": "B型",
+    "height_cm": 167,
+    "hobby": "サッカー、レトロなおもちゃ集め",
+    "special_skill": "ドライブ、子どもの世話",
+    "likes": "いちご、サッカー、おもちゃ",
+    "dislikes": "TVゲーム、大人の駆け引き",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "湯郷温泉"
+    ],
+    "coordinates": [
+      "34.9944, 134.1377"
+    ],
+    "release_date": "2017-09-12"
+  },
+  {
+    "source_id": "113",
+    "name_reading": "おくつ かがみ",
+    "name_ja": "奥津かがみ",
+    "name_en": "KAGAMI OKUTSU",
+    "prefecture": "岡山県",
+    "illustrator": "神岡ちろる",
+    "voice_actor": "久保田未夢",
+    "color_code": "#fff189",
+    "school_year": "高等部一年",
+    "club": "演劇部",
+    "birthday_month": 11,
+    "birthday_day": 10,
+    "constellation": "蠍座",
+    "blood_type": "A型",
+    "height_cm": 143,
+    "hobby": "足踏み洗濯",
+    "special_skill": "化粧水作り",
+    "likes": "かじか蛙の鳴き声",
+    "dislikes": "二日目のタオル",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "奥津温泉"
+    ],
+    "coordinates": [
+      "35.2226, 133.9199"
+    ],
+    "release_date": "2018-11-22"
+  },
+  {
+    "source_id": "86",
+    "name_reading": "みやはま ひとか",
+    "name_ja": "宮浜仁佳",
+    "name_en": "HITOKA MIYAHAMA",
+    "prefecture": "広島県",
+    "illustrator": "掃除朋具",
+    "voice_actor": "長野佑紀",
+    "color_code": "#d15952",
+    "school_year": "高等部一年",
+    "club": "映画研究会",
+    "birthday_month": 6,
+    "birthday_day": 4,
+    "constellation": "双子座",
+    "blood_type": "O型",
+    "height_cm": 157,
+    "hobby": "かき街道での牡蠣の食べ歩き",
+    "special_skill": "利き牡蠣、任侠映画のまねごと",
+    "likes": "生牡蠣、任侠映画、紅葉饅頭",
+    "dislikes": "シカ、義理や仁義を欠くこと",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "宮浜温泉"
+    ],
+    "coordinates": [
+      "34.2729, 132.2547"
+    ],
+    "release_date": "2018-02-20"
+  },
+  {
+    "source_id": "51",
+    "name_reading": "ながと さくら",
+    "name_ja": "長門 櫻",
+    "name_en": "SAKURA NAGATO",
+    "prefecture": "山口県",
+    "illustrator": "シソ",
+    "voice_actor": "千本木彩花",
+    "color_code": "#fdeff2",
+    "school_year": "高等部二年",
+    "club": "文芸部",
+    "birthday_month": 3,
+    "birthday_day": 23,
+    "constellation": "牡羊座",
+    "blood_type": "O型",
+    "height_cm": 154,
+    "hobby": "詩を書くこと、早起きして座禅を組むこと",
+    "special_skill": "書写、テンションを一瞬でOFFにできる",
+    "likes": "金子みすゞ、イカそうめん",
+    "dislikes": "メールで自分の気持ちを伝えること",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "長門湯本温泉"
+    ],
+    "coordinates": [
+      "34.3287, 131.1722"
+    ],
+    "release_date": "2017-10-20"
+  },
+  {
+    "source_id": "96",
+    "name_reading": "ゆだ かおる",
+    "name_ja": "湯田 薫",
+    "name_en": "KAORU YUDA",
+    "prefecture": "山口県",
+    "illustrator": "JUNA",
+    "voice_actor": "指出毬亜",
+    "color_code": "#f7c114",
+    "school_year": "中等部三年",
+    "club": "帰宅部",
+    "birthday_month": 9,
+    "birthday_day": 14,
+    "constellation": "乙女座",
+    "blood_type": "B型",
+    "height_cm": 148,
+    "hobby": "辞書を読むこと、人間をからかうこと",
+    "special_skill": "風水、占い",
+    "likes": "人を化かすこと、ふぐ",
+    "dislikes": "虎（猫科の動物）",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "湯田温泉"
+    ],
+    "coordinates": [
+      "34.1652, 131.4550"
+    ],
+    "release_date": "2018-03-27"
+  },
+  {
+    "source_id": "43",
+    "name_reading": "いや　めぐり",
+    "name_ja": "祖谷メグリ",
+    "name_en": "MEGURI IYA",
+    "prefecture": "徳島県",
+    "illustrator": "yaman**",
+    "voice_actor": "長久友紀",
+    "color_code": "#fc64b1",
+    "school_year": "高等部二年",
+    "club": "ワンダーフォーゲル部",
+    "birthday_month": 8,
+    "birthday_day": 30,
+    "constellation": "乙女座",
+    "blood_type": "B型",
+    "height_cm": 157,
+    "hobby": "秘湯探索、紅葉狩り",
+    "special_skill": "山菜集め、川下り",
+    "likes": "ケーブルカー、鳴門金時、そば米雑炊",
+    "dislikes": "変わらない日常",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "祖谷温泉"
+    ],
+    "coordinates": [
+      "33.8919, 133.8153"
+    ],
+    "release_date": "2017-09-19"
+  },
+  {
+    "source_id": "24",
+    "name_reading": "こんぴら もも",
+    "name_ja": "こんぴら桃萌",
+    "name_en": "MOMO KONPIRA",
+    "prefecture": "香川県",
+    "illustrator": "かにビーム",
+    "voice_actor": "吉田有里",
+    "color_code": "#ff73d2",
+    "school_year": "高等部一年",
+    "club": "演劇部",
+    "birthday_month": 5,
+    "birthday_day": 27,
+    "constellation": "双子座",
+    "blood_type": "AB型",
+    "height_cm": 147,
+    "hobby": "歌舞伎の観劇",
+    "special_skill": "うどんを踏み踏みすること",
+    "likes": "讃岐うどん、黒川姫楽",
+    "dislikes": "背の高い椅子",
+    "unit_lore": "Adhara",
+    "unit_names": [
+      "Adhara"
+    ],
+    "onsen_names": [
+      "こんぴら温泉郷"
+    ],
+    "coordinates": [
+      "34.1911, 133.8203"
+    ],
+    "release_date": "2017-05-05"
+  },
+  {
+    "source_id": "48",
+    "name_reading": "しおのえ しゅうこ",
+    "name_ja": "塩江修子",
+    "name_en": "SHUKO SHIONOE",
+    "prefecture": "香川県",
+    "illustrator": "しじま",
+    "voice_actor": "田辺留依",
+    "color_code": "#fabf14",
+    "school_year": "中等部二年",
+    "club": "文芸部",
+    "birthday_month": 3,
+    "birthday_day": 29,
+    "constellation": "牡羊座",
+    "blood_type": "O型",
+    "height_cm": 157,
+    "hobby": "滝行",
+    "special_skill": "長時間正座",
+    "likes": "ホタル、蕎麦",
+    "dislikes": "パリピ",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "塩江温泉"
+    ],
+    "coordinates": [
+      "34.1572, 134.1054"
+    ],
+    "release_date": "2017-10-10"
+  },
+  {
+    "source_id": "7",
+    "name_reading": "どうご いずみ",
+    "name_ja": "道後泉海",
+    "name_en": "IZUMI DOGO",
+    "prefecture": "愛媛県",
+    "illustrator": "H2SO4",
+    "voice_actor": "篠田みなみ",
+    "color_code": "#fab450",
+    "school_year": "高等部三年",
+    "club": "－",
+    "birthday_month": 8,
+    "birthday_day": 25,
+    "constellation": "乙女座",
+    "blood_type": "A型",
+    "height_cm": 163,
+    "hobby": "読書（特に夏目漱石）",
+    "special_skill": "書道、合気道",
+    "likes": "スクナヒコ様、みかん、鯛のあら汁",
+    "dislikes": "デジタルなもの（PCやスマホなど）",
+    "unit_lore": "SPRiNGS",
+    "unit_names": [
+      "SPRiNGS"
+    ],
+    "onsen_names": [
+      "道後温泉"
+    ],
+    "coordinates": [
+      "33.8512, 132.7859"
+    ],
+    "release_date": "2017-02-10"
+  },
+  {
+    "source_id": "75",
+    "name_reading": "にぶかわ　まなみ",
+    "name_ja": "鈍川まなみ",
+    "name_en": "MANAMI NIBUKAWA",
+    "prefecture": "愛媛県",
+    "illustrator": "さいね",
+    "voice_actor": "鈴原希実",
+    "color_code": "#fcf5db",
+    "school_year": "高等部二年",
+    "club": "陸上部",
+    "birthday_month": 5,
+    "birthday_day": 1,
+    "constellation": "牡牛座",
+    "blood_type": "AB型",
+    "height_cm": 159,
+    "hobby": "サイクリング、ゲーム",
+    "special_skill": "今治タオル集め",
+    "likes": "焼き豚玉子飯、今治タオル",
+    "dislikes": "ペラッペラのタオル",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "鈍川温泉"
+    ],
+    "coordinates": [
+      "33.9822, 132.9356"
+    ],
+    "release_date": "2018-01-12"
+  },
+  {
+    "source_id": "31",
+    "name_reading": "あしずり あかり",
+    "name_ja": "あしずり 星",
+    "name_en": "AKARI ASHIZURI",
+    "prefecture": "高知県",
+    "illustrator": "夜ノみつき",
+    "voice_actor": "大空直美",
+    "color_code": "#787878",
+    "school_year": "中等部二年",
+    "club": "天文部",
+    "birthday_month": 5,
+    "birthday_day": 20,
+    "constellation": "牡牛座",
+    "blood_type": "AB型",
+    "height_cm": 146,
+    "hobby": "科学系トリビア、天体観測",
+    "special_skill": "元素周期表丸暗記、実験",
+    "likes": "かつおのたたき",
+    "dislikes": "ブラックコーヒー",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "あしずり温泉郷"
+    ],
+    "coordinates": [
+      "32.7265, 133.0108"
+    ],
+    "release_date": "2017-07-28"
+  },
+  {
+    "source_id": "64",
+    "name_reading": "はらづる みや",
+    "name_ja": "原鶴美鵺",
+    "name_en": "MIYA HARAZURU",
+    "prefecture": "福岡県",
+    "illustrator": "紅林のえ",
+    "voice_actor": "石飛恵里花",
+    "color_code": "#5882cc",
+    "school_year": "高等部二年",
+    "club": "手芸部",
+    "birthday_month": 1,
+    "birthday_day": 11,
+    "constellation": "山羊座",
+    "blood_type": "A型",
+    "height_cm": 160,
+    "hobby": "鵜飼いで疲れた鵜の世話、陶芸",
+    "special_skill": "裁縫（腕前は温泉むすめの中でも一番）",
+    "likes": "柿饅頭、いちじく、はちみつ",
+    "dislikes": "義理を重んじない人",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "原鶴温泉"
+    ],
+    "coordinates": [
+      "33.3527, 130.7793"
+    ],
+    "release_date": "2017-12-05"
+  },
+  {
+    "source_id": "28",
+    "name_reading": "うれしの りっか",
+    "name_ja": "嬉野六香",
+    "name_en": "RIKKA URESHINO",
+    "prefecture": "佐賀県",
+    "illustrator": "Anmi",
+    "voice_actor": "小澤亜李",
+    "color_code": "#e6e6fa",
+    "school_year": "高等部一年",
+    "club": "茶道部",
+    "birthday_month": 3,
+    "birthday_day": 7,
+    "constellation": "魚座",
+    "blood_type": "AB型",
+    "height_cm": 161,
+    "hobby": "SNSに写真をアップすること",
+    "special_skill": "撮影、煎茶道",
+    "likes": "抹茶味のスイーツ",
+    "dislikes": "ワイン",
+    "unit_lore": "petit corolla",
+    "unit_names": [
+      "petit corolla"
+    ],
+    "onsen_names": [
+      "嬉野温泉"
+    ],
+    "coordinates": [
+      "33.0972, 129.9850"
+    ],
+    "release_date": "2017-06-02"
+  },
+  {
+    "source_id": "87",
+    "name_reading": "たけお せしる",
+    "name_ja": "武雄星知",
+    "name_en": "CECIL TAKEO",
+    "prefecture": "佐賀県",
+    "illustrator": "町村こもり",
+    "voice_actor": "深川芹亜",
+    "color_code": "#c39c61",
+    "school_year": "高等部二年",
+    "club": "文芸部",
+    "birthday_month": 4,
+    "birthday_day": 12,
+    "constellation": "牡羊座",
+    "blood_type": "A型",
+    "height_cm": 151,
+    "hobby": "読書",
+    "special_skill": "焙煎",
+    "likes": "コーヒー",
+    "dislikes": "太陽",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "武雄温泉"
+    ],
+    "coordinates": [
+      "33.1964, 130.0148"
+    ],
+    "release_date": "2018-02-23"
+  },
+  {
+    "source_id": "97",
+    "name_reading": "ひらど もとえ",
+    "name_ja": "平戸基恵",
+    "name_en": "MOTOE HIRADO",
+    "prefecture": "長崎県",
+    "illustrator": "ねこめたる",
+    "voice_actor": "矢野妃菜喜",
+    "color_code": "#3ba63a",
+    "school_year": "高等部二年",
+    "club": "水泳部",
+    "birthday_month": 10,
+    "birthday_day": 1,
+    "constellation": "天秤座",
+    "blood_type": "B型",
+    "height_cm": 162,
+    "hobby": "アクセサリー収集",
+    "special_skill": "水泳、物を売買すること",
+    "likes": "海外のアクセサリー、鯛茶漬け",
+    "dislikes": "何も信じないこと",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "平戸温泉"
+    ],
+    "coordinates": [
+      "33.3717, 129.5518"
+    ],
+    "release_date": "2018-03-30"
+  },
+  {
+    "source_id": "102",
+    "name_reading": "うんぜん いのり",
+    "name_ja": "雲仙伊乃里",
+    "name_en": "INORI UNZEN",
+    "prefecture": "長崎県",
+    "illustrator": "カグユヅ",
+    "voice_actor": "奥野香耶",
+    "color_code": "#e6e8ff",
+    "school_year": "高等部二年",
+    "club": "帰宅部",
+    "birthday_month": 7,
+    "birthday_day": 1,
+    "constellation": "蟹座",
+    "blood_type": "A型",
+    "height_cm": 158,
+    "hobby": "ビードロ集め、ステンドグラスアート",
+    "special_skill": "祓魔、聖歌、ビードロアクセづくり",
+    "likes": "温泉たまご、カステラ、湯せんぺい",
+    "dislikes": "災い、争いごと、動物の感動ドキュメンタリー（泣きまくるので）",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "雲仙温泉"
+    ],
+    "coordinates": [
+      "32.7419, 130.2609"
+    ],
+    "release_date": "2018-05-15"
+  },
+  {
+    "source_id": "128",
+    "name_reading": "おばま あまね",
+    "name_ja": "小浜あまね",
+    "name_en": "AMANE OBAMA",
+    "prefecture": "長崎県",
+    "illustrator": "かかげ",
+    "voice_actor": "鬼頭明里",
+    "color_code": "#888bfe",
+    "school_year": "高等部二年生",
+    "club": "チア部",
+    "birthday_month": 6,
+    "birthday_day": 30,
+    "constellation": "蟹座",
+    "blood_type": "A型",
+    "height_cm": 165,
+    "hobby": "他人の応援、（主に龍の）絵を描くこと、足湯",
+    "special_skill": "飴と鞭を使いこなすこと",
+    "likes": "蒸し料理、小浜ちゃんぽん、誰かの成功",
+    "dislikes": "応援するものがない状態",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "小浜温泉"
+    ],
+    "coordinates": [
+      "32.7283, 130.2082"
+    ],
+    "release_date": "2023-05-31"
+  },
+  {
+    "source_id": "20",
+    "name_reading": "くろかわ きら",
+    "name_ja": "黒川姫楽",
+    "name_en": "KIRA KUROKAWA",
+    "prefecture": "熊本県",
+    "illustrator": "三嶋くろね",
+    "voice_actor": "田中美海",
+    "color_code": "#8b88ce",
+    "school_year": "高等部三年",
+    "club": "帰宅部",
+    "birthday_month": 1,
+    "birthday_day": 1,
+    "constellation": "山羊座",
+    "blood_type": "AB型",
+    "height_cm": 162,
+    "hobby": "スイーツ巡り",
+    "special_skill": "穴掘り",
+    "likes": "温泉手形集め",
+    "dislikes": "調和が乱れること",
+    "unit_lore": "Adhara",
+    "unit_names": [
+      "Adhara"
+    ],
+    "onsen_names": [
+      "黒川温泉"
+    ],
+    "coordinates": [
+      "33.0780, 131.1417"
+    ],
+    "release_date": "2017-07-21"
+  },
+  {
+    "source_id": "32",
+    "name_reading": "たまな まみ",
+    "name_ja": "玉名満美",
+    "name_en": "MAMI TAMANA",
+    "prefecture": "熊本県",
+    "illustrator": "みらくるる",
+    "voice_actor": "青木陽菜",
+    "color_code": "#d8bfd8",
+    "school_year": "高等部二年",
+    "club": "陸上部",
+    "birthday_month": 4,
+    "birthday_day": 1,
+    "constellation": "牡羊座",
+    "blood_type": "O型",
+    "height_cm": 154,
+    "hobby": "ラーメンを食べること",
+    "special_skill": "ラーメンを美味しく食べること",
+    "likes": "玉名ラーメン、シャク、マラソン",
+    "dislikes": "焦がしにんにくを入れない人",
+    "unit_lore": "VUCCA",
+    "unit_names": [
+      "VUCCA"
+    ],
+    "onsen_names": [
+      "玉名温泉"
+    ],
+    "coordinates": [
+      "32.9387, 130.5570"
+    ],
+    "release_date": "2017-08-04"
+  },
+  {
+    "source_id": "56",
+    "name_reading": "あそ ほむら",
+    "name_ja": "阿蘇ほむら",
+    "name_en": "HOMURA ASO",
+    "prefecture": "熊本県",
+    "illustrator": "ももこ",
+    "voice_actor": "髙橋麻里",
+    "color_code": "#ff7f7f",
+    "school_year": "高等部三年",
+    "club": "帰宅部",
+    "birthday_month": 2,
+    "birthday_day": 9,
+    "constellation": "水瓶座",
+    "blood_type": "AB型",
+    "height_cm": 153,
+    "hobby": "お昼寝",
+    "special_skill": "一度寝るとなかなか起きないこと",
+    "likes": "あか牛丼、いきなり団子",
+    "dislikes": "昼寝を邪魔されること",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "阿蘇温泉郷"
+    ],
+    "coordinates": [
+      "32.9737, 131.0424"
+    ],
+    "release_date": "2017-11-07"
+  },
+  {
+    "source_id": "111",
+    "name_reading": "ひとよし あおい",
+    "name_ja": "人吉青井",
+    "name_en": "AOI HITOYOSHI",
+    "prefecture": "熊本県",
+    "illustrator": "煎路",
+    "voice_actor": "青山吉能",
+    "color_code": "#feeed6",
+    "school_year": "高等部二年",
+    "club": "弓道部",
+    "birthday_month": 4,
+    "birthday_day": 28,
+    "constellation": "牡牛座",
+    "blood_type": "A型",
+    "height_cm": 159,
+    "hobby": "お城巡り、ラフティング",
+    "special_skill": "霧隠れ、全国の名城の特徴を暗記",
+    "likes": "球磨焼酎、晩秋の霧",
+    "dislikes": "標準語",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "人吉温泉"
+    ],
+    "coordinates": [
+      "32.2043, 130.7564"
+    ],
+    "release_date": "2018-09-11"
+  },
+  {
+    "source_id": "11",
+    "name_reading": "かなでばーでんゆふいん",
+    "name_ja": "奏・バーデン・由布院",
+    "name_en": "YUFUIN BADEN KANADE",
+    "prefecture": "大分県",
+    "illustrator": "小原トメ太（QP:flapper）",
+    "voice_actor": "和多田美咲",
+    "color_code": "#ffb0d7",
+    "school_year": "高等部一年",
+    "club": "－",
+    "birthday_month": 6,
+    "birthday_day": 15,
+    "constellation": "双子座",
+    "blood_type": "AB型",
+    "height_cm": 137,
+    "hobby": "お笑いのライブを見ること、楽器店巡り",
+    "special_skill": "楽器の演奏、ギャグ、モノマネ",
+    "likes": "ドーナツ、アップルパイ、ハンバーグ",
+    "dislikes": "納豆、梅干しなどの酸っぱい物（あまりに酸っぱいと気絶する）",
+    "unit_lore": "SPRiNGS",
+    "unit_names": [
+      "SPRiNGS"
+    ],
+    "onsen_names": [
+      "由布院温泉"
+    ],
+    "coordinates": [
+      "33.2660, 131.3685"
+    ],
+    "release_date": "2017-02-24"
+  },
+  {
+    "source_id": "14",
+    "name_reading": "べっぷ たまき",
+    "name_ja": "別府環綺",
+    "name_en": "TAMAKI BEPPU",
+    "prefecture": "大分県",
+    "illustrator": "ぽんかん⑧",
+    "voice_actor": "岩橋由佳",
+    "color_code": "#6e6efa",
+    "school_year": "高等部三年",
+    "club": "－",
+    "birthday_month": 8,
+    "birthday_day": 8,
+    "constellation": "獅子座",
+    "blood_type": "AB型",
+    "height_cm": 157,
+    "hobby": "人間観察",
+    "special_skill": "蒸し料理（特にプリン）",
+    "likes": "地獄蒸し料理",
+    "dislikes": "積極的すぎる人",
+    "unit_lore": "AKATSUKI",
+    "unit_names": [
+      "AKATSUKI"
+    ],
+    "onsen_names": [
+      "別府温泉"
+    ],
+    "coordinates": [
+      "33.2776, 131.5060"
+    ],
+    "release_date": "2017-05-19"
+  },
+  {
+    "source_id": "83",
+    "name_reading": "ひた あやめ",
+    "name_ja": "日田絢芽",
+    "name_en": "AYAME HITA",
+    "prefecture": "大分県",
+    "illustrator": "咲良ゆき",
+    "voice_actor": "田中音緒",
+    "color_code": "#68a4d9",
+    "school_year": "高等部三年",
+    "club": "帰宅部",
+    "birthday_month": 9,
+    "birthday_day": 1,
+    "constellation": "乙女座",
+    "blood_type": "O型",
+    "height_cm": 172,
+    "hobby": "大勢を連れて遊びに行くこと",
+    "special_skill": "チキンレース",
+    "likes": "夕焼け、賑やかな雰囲気、屋形船",
+    "dislikes": "うじうじ悩むこと",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "日田温泉"
+    ],
+    "coordinates": [
+      "33.3122, 130.9319"
+    ],
+    "release_date": "2018-02-09"
+  },
+  {
+    "source_id": "120",
+    "name_reading": "ゆのひら とうか",
+    "name_ja": "湯平燈華",
+    "name_en": "TOUKA YUNOHIRA",
+    "prefecture": "大分県",
+    "illustrator": "吉田依世",
+    "voice_actor": "礒部花凜",
+    "color_code": "#aea9c3",
+    "school_year": "高等部三年",
+    "club": "映画研究会",
+    "birthday_month": 12,
+    "birthday_day": 28,
+    "constellation": "山羊座",
+    "blood_type": "A型",
+    "height_cm": 164,
+    "hobby": "夜の散歩、『男はつらいよ』シリーズを見る",
+    "special_skill": "料理（手作りお粥、手作りパン）",
+    "likes": "そうめん、お酒、寅さん",
+    "dislikes": "情に厚くない人",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "湯平温泉"
+    ],
+    "coordinates": [
+      "33.1922, 131.3254"
+    ],
+    "release_date": "2019-09-06"
+  },
+  {
+    "source_id": "57",
+    "name_reading": "きたごう このみ",
+    "name_ja": "北郷このみ",
+    "name_en": "KONOMI KITAGO",
+    "prefecture": "宮崎県",
+    "illustrator": "胡麻乃りお",
+    "voice_actor": "江口菜子",
+    "color_code": "#fff799",
+    "school_year": "高等部一年",
+    "club": "帰宅部",
+    "birthday_month": 9,
+    "birthday_day": 5,
+    "constellation": "乙女座",
+    "blood_type": "A型",
+    "height_cm": 151,
+    "hobby": "お花見（大騒ぎするのではなく、しっとり）",
+    "special_skill": "懐石料理やお造り作り、フルーツの飾り切り",
+    "likes": "伊勢エビ、業物の包丁、日向夏",
+    "dislikes": "目立つこと、切れない包丁",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "北郷温泉"
+    ],
+    "coordinates": [
+      "31.6572, 131.3842"
+    ],
+    "release_date": "2017-11-10"
+  },
+  {
+    "source_id": "16",
+    "name_reading": "いぶすき えりな",
+    "name_ja": "指宿絵璃菜",
+    "name_en": "ERINA IBUSUKI",
+    "prefecture": "鹿児島県",
+    "illustrator": "竹花ノート",
+    "voice_actor": "松田颯水",
+    "color_code": "#ff69b4",
+    "school_year": "高等部一年",
+    "club": "奇術研究部",
+    "birthday_month": 6,
+    "birthday_day": 1,
+    "constellation": "双子座",
+    "blood_type": "B型",
+    "height_cm": 159,
+    "hobby": "砂蒸し",
+    "special_skill": "どこでも寝れる、フラダンス",
+    "likes": "さつま揚げ、そうめん流し",
+    "dislikes": "細かい作業（針の糸通し）",
+    "unit_lore": "LUSH STAR☆",
+    "unit_names": [
+      "LUSH STAR☆"
+    ],
+    "onsen_names": [
+      "指宿温泉"
+    ],
+    "coordinates": [
+      "31.2231, 130.6554"
+    ],
+    "release_date": "2017-04-07"
+  },
+  {
+    "source_id": "81",
+    "name_reading": "きりしま くろえ",
+    "name_ja": "霧島黒恵",
+    "name_en": "KUROE KIRISHIMA",
+    "prefecture": "鹿児島県",
+    "illustrator": "魔太郎",
+    "voice_actor": "佐藤日向",
+    "color_code": "#4c484c",
+    "school_year": "高等部三年",
+    "club": "演劇部",
+    "birthday_month": 11,
+    "birthday_day": 7,
+    "constellation": "蠍座",
+    "blood_type": "A型",
+    "height_cm": 163,
+    "hobby": "お酒を飲むこと",
+    "special_skill": "焼酎利き酒",
+    "likes": "黒豚、黒酢",
+    "dislikes": "噴火",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "霧島温泉郷"
+    ],
+    "coordinates": [
+      "31.8866, 130.8331"
+    ],
+    "release_date": "2018-02-02"
+  },
+  {
+    "source_id": "69",
+    "name_reading": "いりおもてじま やえか",
+    "name_ja": "西表島八重夏",
+    "name_en": "YAEKA IRIOMOTEJIMA",
+    "prefecture": "沖縄県",
+    "illustrator": "茨乃",
+    "voice_actor": "田村響華",
+    "color_code": "#5bdeff",
+    "school_year": "中等部一年",
+    "club": "天文部",
+    "birthday_month": 2,
+    "birthday_day": 22,
+    "constellation": "魚座",
+    "blood_type": "B型",
+    "height_cm": 146,
+    "hobby": "イリオモテヤマネコと一緒に天体観測",
+    "special_skill": "動物と仲良くなること、狩猟採集",
+    "likes": "動物、サンゴ、サトウキビ",
+    "dislikes": "コンクリート、コミュニケーション",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "西表島温泉"
+    ],
+    "coordinates": [
+      "24.2574, 123.8659"
+    ],
+    "release_date": "2017-12-22"
+  },
+  {
+    "source_id": "110",
+    "name_reading": "ぜんしい  ねいわん",
+    "name_ja": "尖石内湾",
+    "name_en": "NEIWAN JIANSHIH",
+    "prefecture": "台湾",
+    "illustrator": "佃煮のりお",
+    "voice_actor": "安齋由香里",
+    "color_code": "#c4f2f9",
+    "school_year": "中等部三年",
+    "club": "アニメーション研究会",
+    "birthday_month": 4,
+    "birthday_day": 16,
+    "constellation": "牡牛座",
+    "blood_type": "O型",
+    "height_cm": 160,
+    "hobby": "森林浴、客家の花柄のアイテム集め",
+    "special_skill": "漫画を描くこと",
+    "likes": "ビーフン、東方美人茶",
+    "dislikes": "ケチな人",
+    "unit_lore": "未所属",
+    "unit_names": [],
+    "onsen_names": [
+      "尖石温泉"
+    ],
+    "coordinates": [
+      "24.6873, 121.2223"
+    ],
+    "release_date": "2018-09-07",
+    "warnings": [
+      "Source constellation is 牡牛座 for April 16; preserved as published despite the date mismatch."
+    ]
+  }
+]

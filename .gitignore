@@ -16,6 +16,11 @@ __pycache__/
 /data/reviewed/
 /data/exports/
 
+# Local artwork sources and crop measurements keyed by their private URLs
+/imgandurls.json
+/frontend/src/standing-art-bounds.json
+/frontend/src/standing-art-bounds.json.tmp
+
 # Local database backups
 /backups/
 
