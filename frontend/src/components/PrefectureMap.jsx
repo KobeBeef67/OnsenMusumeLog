@@ -25,9 +25,9 @@ export default function PrefectureMap({ region, characters, stageRef, motion, op
   }, [region.id, characters, isHeavenlyRealm]);
   const [active, setActive] = useState(null);
   const focusTargets = useRef(new Map());
-  function followPin(event, pin, character) {
+  function followPin(event, pin) {
     if (!motion) return;
-    animateProfileLink(event, character, mapPortraitCrop, () => {
+    animateProfileLink(event, mapPortraitCrop, () => {
       // Touch activation may arrive before the hover preview has been rendered.
       if (active?.key !== pin.key) flushSync(() => setActive(pin));
       return stageRef.current.querySelector(".pin-preview .face-strip");
@@ -65,7 +65,7 @@ export default function PrefectureMap({ region, characters, stageRef, motion, op
             onMouseLeave={() => { setActive(null); onHighlight(character.source_id, false); }}
             onFocus={() => { setActive(pin); onHighlight(character.source_id, true); }}
             onBlur={() => { setActive(null); onHighlight(character.source_id, false); }}
-            onClick={event => followPin(event, pin, character)}
+            onClick={event => followPin(event, pin)}
           ><span className="pin-ring" aria-hidden="true" /></a>;
         }))}
         {active && (

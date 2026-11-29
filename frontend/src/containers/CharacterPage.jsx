@@ -1,10 +1,11 @@
 import React, { useState } from "react";
 import CharacterCatalog from "../components/CharacterCatalog";
 import CharacterArtwork from "../components/CharacterArtwork";
+import CropDialog from "../components/CropDialog";
 import DetailsDialog from "../components/DetailsDialog";
 import FavoriteButton from "../components/FavoriteButton";
 import VisitedButtons from "../components/VisitedButtons";
-import { useCharacterDetails } from "../characterDetails";
+import { standingBoundsFor, useCharacterDetails } from "../characterDetails";
 
 export default function CharacterPage({
   character,
@@ -18,7 +19,9 @@ export default function CharacterPage({
   onClose,
 }) {
   const [editing, setEditing] = useState(false);
+  const [cropping, setCropping] = useState(false);
   const details = useCharacterDetails(character);
+  const standingBounds = standingBoundsFor(character, details);
   const profileUrl = /^https?:\/\//i.test(details.source_url ?? "") ? details.source_url : null;
   const locations = [character.prefecture, ...character.onsen_names].filter(
     Boolean,
@@ -34,9 +37,30 @@ export default function CharacterPage({
           <FavoriteButton character={character} disabled={artworkInTransit} />
         </div>
       </div>
-      <button className="profile-close" type="button" autoFocus onClick={onClose} aria-label="Close profile">
-        <span className="profile-close-icon" aria-hidden="true" />
-      </button>
+      <div className="profile-controls">
+        <details className="profile-options"
+          onBlur={event => {
+            if (!event.currentTarget.contains(event.relatedTarget)) event.currentTarget.open = false;
+          }}
+          onKeyDown={event => {
+            const menu = event.currentTarget;
+            if (event.key !== "Escape" || !menu.open) return;
+            event.preventDefault();
+            menu.open = false;
+            menu.querySelector("summary").focus();
+          }}>
+          <summary aria-label="Profile options" title="Profile options">⋯</summary>
+          <button type="button" onClick={event => {
+            const menu = event.currentTarget.closest("details");
+            menu.open = false;
+            menu.querySelector("summary").focus();
+            setCropping(true);
+          }}>Configure crop</button>
+        </details>
+        <button className="profile-close" type="button" autoFocus onClick={onClose} aria-label="Close profile">
+          <span className="profile-close-icon" aria-hidden="true" />
+        </button>
+      </div>
       <div className="profile-content" role="region" aria-label="Profile and catalog"
         tabIndex={0} inert={artworkInTransit}>
         <section className="profile-details">
@@ -57,7 +81,7 @@ export default function CharacterPage({
           </div>
           {editing && (
             <DetailsDialog
-              character={{ ...character, ...details }}
+              character={{ ...character, ...details, standing_art_bounds: standingBounds }}
               onSave={onSaveDetails}
               onClose={() => setEditing(false)}
             />
@@ -66,6 +90,8 @@ export default function CharacterPage({
         <CharacterCatalog catalog={catalog} characterId={character.source_id}
           collectionData={collectionData} onToggle={onToggle} />
       </div>
+      {cropping && <CropDialog details={details} initialBounds={standingBounds}
+        onSave={onSaveDetails} onClose={() => setCropping(false)} />}
     </section>
   );
 }

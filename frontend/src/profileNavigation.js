@@ -8,7 +8,7 @@ export function readMapMotion() {
   return !matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 
-export function animateProfileLink(event, character, crop, findPortrait, openProfile) {
+export function animateProfileLink(event, crop, findPortrait, openProfile) {
   if (event.defaultPrevented || event.button !== 0 || event.metaKey ||
       event.ctrlKey || event.shiftKey || event.altKey) return;
 
@@ -27,6 +27,6 @@ export function animateProfileLink(event, character, crop, findPortrait, openPro
     radius: getComputedStyle(portrait).borderRadius,
     url: image.src,
     dimensions: { width: image.naturalWidth, height: image.naturalHeight },
-    bounds: image.src === character.main_img ? character.standing_art_bounds : null,
+    bounds: image.dataset.standingBounds ? JSON.parse(image.dataset.standingBounds) : null,
   });
 }

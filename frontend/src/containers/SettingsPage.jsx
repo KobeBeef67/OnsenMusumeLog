@@ -101,10 +101,10 @@ export default function SettingsPage({ collectionData, detailEdits, restoreColle
       />
       <JsonTransfer
         title="Character images"
-        description="Transfer character page URLs and regular and SD image URLs using imgandurls.json."
+        description="Transfer character page URLs, image URLs, and saved crops using imgandurls.json."
         onDownload={downloadImages}
         parse={text => decodeImages(text, characters)}
-        preview={records => `Update all three URL fields for ${records.length} character records by source ID. Empty fields clear saved URLs.`}
+        preview={records => `Update URLs and crops for ${records.length} character records by source ID. Empty fields clear saved URLs.`}
         confirmLabel="Apply image records"
         apply={importImages}
       />

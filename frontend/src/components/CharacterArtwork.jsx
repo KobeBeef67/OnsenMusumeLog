@@ -1,10 +1,11 @@
 import React, { useState } from "react";
-import { useCharacterDetails } from "../characterDetails";
+import { standingBoundsFor, useCharacterDetails } from "../characterDetails";
 
 export function useArtwork(character, preferSd = false) {
-  const { main_img, sd_img } = useCharacterDetails(character);
+  const details = useCharacterDetails(character);
+  const { main_img, sd_img } = details;
   const [failedUrls, setFailedUrls] = useState(() => new Set());
-  const main = { kind: "main", url: main_img };
+  const main = { kind: "main", url: main_img, bounds: standingBoundsFor(character, details) };
   const sd = { kind: "sd", url: sd_img };
   const order = preferSd ? [sd, main] : [main, sd];
   const artwork = order.find(({ url }) => url && !failedUrls.has(url));
@@ -30,11 +31,9 @@ export default function CharacterArtwork({ character, preferSd = false, decorati
   const artwork = useArtwork(character, preferSd);
   if (!artwork) return <HotSpringPlaceholder />;
 
-  const { kind, url, onError } = artwork;
+  const { kind, url, onError, bounds } = artwork;
   const description = kind === "sd" ? "SD artwork" : "full-body artwork";
   const label = character.name_ja + " · " + description;
-  // Only apply standing-art bounds to the original main image they describe.
-  const bounds = kind === "main" && url === character.main_img ? character.standing_art_bounds : null;
   if (!bounds) {
     return <img src={url} alt={decorative ? "" : label} data-artwork={kind}
       draggable={false} onError={onError} />;

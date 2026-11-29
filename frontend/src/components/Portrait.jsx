@@ -26,6 +26,7 @@ export default function Portrait({ character, faceStrip = false }) {
           alt=""
           loading="lazy"
           data-artwork={artwork.kind}
+          data-standing-bounds={artwork.bounds ? JSON.stringify(artwork.bounds) : undefined}
           onError={artwork.onError}
           style={cropStyle}
         />

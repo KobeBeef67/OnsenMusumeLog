@@ -8,10 +8,28 @@ export const urlFields = {
   sd_img: "SD image URL",
 };
 
-// Store one complete replacement per edited character, including explicit blanks.
+function isStandingArtworkBounds(bounds) {
+  if (!bounds || typeof bounds !== "object") return false;
+  const { imageWidth, imageHeight, x, y, width, height } = bounds;
+  return [imageWidth, imageHeight, x, y, width, height].every(Number.isSafeInteger) &&
+    x >= 0 && y >= 0 && width > 0 && height > 0 &&
+    width <= imageWidth - x && height <= imageHeight - y;
+}
+
+export function standingBoundsFor(character, details) {
+  return details.standing_art_bounds ??
+    (details.main_img === character.main_img ? character.standing_art_bounds : null);
+}
+
+// Store the measured rectangle alongside the regular image it belongs to.
 export function detailRecord(character) {
-  const { source_id, source_url, main_img, sd_img } = character;
-  return { source_id, source_url: source_url || "", main_img: main_img || "", sd_img: sd_img || "" };
+  const { source_id, source_url, main_img, sd_img, standing_art_bounds } = character;
+  const record = { source_id, source_url: source_url || "", main_img: main_img || "", sd_img: sd_img || "" };
+  if (main_img && isStandingArtworkBounds(standing_art_bounds)) {
+    const { imageWidth, imageHeight, x, y, width, height } = standing_art_bounds;
+    record.standing_art_bounds = { imageWidth, imageHeight, x, y, width, height };
+  }
+  return record;
 }
 
 export function readDetails() {
@@ -26,7 +44,8 @@ export function readDetails() {
         typeof id !== "string" || !id.trim() || details.has(id) ||
         Object.keys(urlFields).some(field =>
           row[field] != null && typeof row[field] !== "string",
-        )
+        ) ||
+        (row.standing_art_bounds != null && (!row.main_img || !isStandingArtworkBounds(row.standing_art_bounds)))
       ) throw new Error();
       details.set(id, detailRecord(row));
     }
@@ -77,15 +96,17 @@ export function decodeImages(text, characters) {
         throw new Error(`Row ${index + 1} needs a ${field} field.`);
       }
     }
-    const record = detailRecord(row);
     for (const [field, label] of Object.entries(urlFields)) {
-      const url = record[field].trim();
+      const url = (row[field] ?? "").trim();
       if (url && (!URL.canParse(url) || !["https:", "http:"].includes(new URL(url).protocol))) {
         throw new Error(`Row ${index + 1}: ${label} must be an HTTP or HTTPS URL.`);
       }
-      record[field] = url;
+      row[field] = url;
     }
-    return record;
+    if (row.standing_art_bounds != null && (!row.main_img || !isStandingArtworkBounds(row.standing_art_bounds))) {
+      throw new Error(`Row ${index + 1}: standing_art_bounds needs a regular image URL and a rectangle inside the image.`);
+    }
+    return detailRecord(row);
   });
 }
 
@@ -95,6 +116,9 @@ export function useCharacterDetails(character) {
 
 // Export the effective local catalog, including untouched prefilled records.
 export function exportRecords(characters, edits) {
-  return characters.map(character => detailRecord(edits.get(character.source_id) ?? character))
+  return characters.map(character => {
+    const details = edits.get(character.source_id) ?? character;
+    return detailRecord({ ...details, standing_art_bounds: standingBoundsFor(character, details) });
+  })
     .filter(record => edits.has(record.source_id) || record.source_url || record.main_img || record.sd_img);
 }

@@ -7,7 +7,7 @@ import { animateProfileLink, readMapMotion } from "../profileNavigation";
 export default function CharacterLink({ character, detailed, openProfile, highlighted, onHighlight }) {
   function followCharacter(event) {
     if (!openProfile || !readMapMotion()) return;
-    animateProfileLink(event, character, squareCrop,
+    animateProfileLink(event, squareCrop,
       () => event.currentTarget.querySelector(".portrait"), openProfile);
   }
 

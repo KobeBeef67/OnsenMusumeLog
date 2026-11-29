@@ -37,6 +37,7 @@ export default function DetailsDialog({ character, onSave, onClose }) {
         return;
       }
     }
+    if (record.main_img !== (character.main_img ?? "").trim()) delete record.standing_art_bounds;
     try {
       onSave(record, event.nativeEvent.submitter?.value === "download");
       onClose();
