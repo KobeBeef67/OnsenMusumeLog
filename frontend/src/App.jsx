@@ -358,7 +358,7 @@ export default function App() {
           />
         )}
         <footer>
-          <span>This is an independent fan work and is not affiliated with © ONSEN MUSUME PROJECT in any way.</span>
+          <span>This is an independent fan work &amp; is not affiliated with © ONSEN MUSUME PROJECT in any way.</span>
           {view === "Map" && browsing && (
             <span>
               Map adapted from{" "}
