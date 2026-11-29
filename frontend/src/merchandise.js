@@ -37,6 +37,9 @@ function decodeListings(rows, section, knownCharacters) {
           (isMerchandise && typeof row.active !== "boolean")) {
         throw new Error(isMerchandise ? "expected a product type and availability" : "expected a product type");
       }
+      if (row.active !== undefined && typeof row.active !== "boolean") {
+        throw new Error("expected availability to be true or false");
+      }
       if (!Array.isArray(row.character_ids) ||
           new Set(row.character_ids).size !== row.character_ids.length ||
           !row.character_ids.every(id => knownCharacters.has(id))) {
@@ -56,7 +59,8 @@ function decodeListings(rows, section, knownCharacters) {
         character_ids: row.character_ids,
         image_url: optionalUrl(row.image_url),
         source_url: optionalUrl(row.source_url),
-        ...(isMerchandise ? { price: row.price?.trim() || null, active: row.active } : {}),
+        ...(isMerchandise ? { price: row.price?.trim() || null } : {}),
+        ...(row.active === undefined ? {} : { active: row.active }),
       };
     } catch (error) {
       throw new Error(`${section} row ${index + 1}: ${error.message}.`);

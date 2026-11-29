@@ -1193,6 +1193,45 @@ html:has(.character-modal[open]) {
 .profile-details p {
   margin: 0.5em 0;
 }
+.profile-name-row,
+.profile-location-row {
+  display: flex;
+  align-items: center;
+  gap: 8px 14px;
+}
+.profile-name-row {
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.profile-name-row h2 {
+  margin: 0;
+}
+.profile-location-row p {
+  min-width: 0;
+}
+.trip-planner-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 5px 10px;
+  color: var(--primary);
+  white-space: nowrap;
+}
+.profile-location-row .trip-planner-button {
+  flex: 0 0 44px;
+  justify-content: center;
+  padding: 0;
+}
+.trip-plane,
+.trip-plane svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+.trip-plane {
+  pointer-events: none;
+}
 .profile-links {
   display: flex;
   flex-wrap: wrap;
@@ -1463,6 +1502,162 @@ html:has(.character-modal[open]) {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
+}
+
+.trip-planner {
+  width: min(44rem, calc(100% - 2rem));
+  max-height: 88dvh;
+  overflow: auto;
+  padding: clamp(16px, 4vw, 30px);
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overscroll-behavior: contain;
+}
+.trip-planner::backdrop {
+  background: var(--dialog-shade);
+}
+.trip-planner[open],
+.trip-planner[open]::backdrop {
+  animation: trip-planner-fade-in 250ms ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .trip-planner[open],
+  .trip-planner[open]::backdrop {
+    animation-duration: 150ms;
+  }
+}
+@keyframes trip-planner-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.trip-heading,
+.trip-results-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+}
+.trip-heading h2,
+.trip-results-heading h3,
+.trip-location-group h4 {
+  margin: 0;
+}
+.trip-heading > div > span {
+  color: var(--muted);
+}
+.trip-maps-settings-button {
+  margin-top: 12px;
+  color: var(--primary);
+}
+.maps-settings h2 {
+  margin: 0 0 16px;
+}
+.maps-settings p {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.trip-purposes {
+  min-width: 0;
+  margin: 22px 0;
+  padding: 0;
+  border: 0;
+}
+.trip-purposes legend {
+  margin-bottom: 10px;
+  font-weight: 650;
+}
+.trip-purpose-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.trip-purpose-options label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.trip-purpose-options label:has(input:checked) {
+  background: var(--highlight);
+  border-color: var(--primary);
+}
+.trip-purpose-options input {
+  accent-color: var(--primary);
+}
+.trip-results {
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.trip-location-group {
+  margin-top: 14px;
+}
+.trip-location-group h4 {
+  color: var(--primary);
+}
+.trip-location-group p,
+.trip-results > p {
+  color: var(--muted);
+}
+.trip-location-list {
+  display: grid;
+  gap: 6px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.trip-location {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 6px;
+}
+.trip-location input,
+.trip-export textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--tint);
+  color: var(--ink);
+  font: inherit;
+}
+.trip-location-action {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--primary);
+}
+.trip-location-action:hover {
+  background: var(--highlight);
+}
+.trip-location-action svg {
+  width: 20px;
+  height: 20px;
+}
+.trip-export {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+  margin-top: 12px;
+}
+.trip-export textarea {
+  resize: vertical;
+}
+.trip-copy-status:not(:empty) {
+  margin-top: 10px;
+  color: var(--muted);
 }
 
 .regional-map {

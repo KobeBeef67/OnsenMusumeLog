@@ -4,8 +4,10 @@ import CharacterArtwork from "../components/CharacterArtwork";
 import CropDialog from "../components/CropDialog";
 import DetailsDialog from "../components/DetailsDialog";
 import FavoriteButton from "../components/FavoriteButton";
+import TripPlannerButton from "../components/TripPlannerButton";
 import VisitedButtons from "../components/VisitedButtons";
 import { standingBoundsFor, useCharacterDetails } from "../characterDetails";
+import TripPlanner from "./TripPlanner";
 
 export default function CharacterPage({
   character,
@@ -20,6 +22,7 @@ export default function CharacterPage({
 }) {
   const [editing, setEditing] = useState(false);
   const [cropping, setCropping] = useState(false);
+  const [planningTrip, setPlanningTrip] = useState(false);
   const details = useCharacterDetails(character);
   const standingBounds = standingBoundsFor(character, details);
   const profileUrl = /^https?:\/\//i.test(details.source_url ?? "") ? details.source_url : null;
@@ -64,8 +67,14 @@ export default function CharacterPage({
       <div className="profile-content" role="region" aria-label="Profile and catalog"
         tabIndex={0} inert={artworkInTransit}>
         <section className="profile-details">
-          <h2>{character.name_en}</h2>
-          <p>{locations.join(" · ") || "特別キャラクター"}</p>
+          <div className="profile-name-row">
+            <h2>{character.name_en}</h2>
+            {!compact && <TripPlannerButton plannerOpen={planningTrip} onOpen={() => setPlanningTrip(true)} />}
+          </div>
+          <div className="profile-location-row">
+            <p>{locations.join(" · ") || "特別キャラクター"}</p>
+            {compact && <TripPlannerButton compact plannerOpen={planningTrip} onOpen={() => setPlanningTrip(true)} />}
+          </div>
           {character.onsen_names.length > 0 && (
             <div className="profile-visits">
               <VisitedButtons character={character} showNames />
@@ -92,6 +101,7 @@ export default function CharacterPage({
       </div>
       {cropping && <CropDialog details={details} initialBounds={standingBounds}
         onSave={onSaveDetails} onClose={() => setCropping(false)} />}
+      {planningTrip && <TripPlanner character={character} catalog={catalog} onClose={() => setPlanningTrip(false)} />}
     </section>
   );
 }
